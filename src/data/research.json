@@ -4,13 +4,13 @@
   {
    "tag": "Powder Synthesis",
    "title": "Shape- and size-controlled particles",
-   "text": "Design of particle morphology through molten salt, hydrothermal and solvothermal synthesis, including plate-shaped ZnO, TiO₂, SnO₂ nanopowders and NaNbO₃ / SrTiO₃ electroceramic powders.",
+   "text": "Design of particle morphology through molten salt, hydrothermal and solvothermal synthesis, including plate-shaped ZnO, TiO₂, SnO₂ nanopowders and BaTiO₃, NaNbO₃ and SrTiO₃ electroceramic powders.",
    "glyph": "shapes"
   },
   {
    "tag": "Electroceramics",
    "title": "Lead-free piezoelectric ceramics",
-   "text": "Alkali niobate (KNN-based) piezoceramics, single-crystal piezoceramics for biomedical applications and lead-free piezoelectric materials for nanogenerators in wearable electronics.",
+   "text": "Barium titanate (BaTiO₃) and alkali niobate (KNN-based) lead-free piezoceramics, single-crystal piezoceramics for biomedical applications and lead-free piezoelectric materials for nanogenerators in wearable electronics.",
    "glyph": "cube"
   },
   {
