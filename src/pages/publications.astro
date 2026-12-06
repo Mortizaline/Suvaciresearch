@@ -13,7 +13,7 @@ const years = [...new Set(all.map((p) => p.year).filter(Boolean))].sort((a, b) =
 const byYear = years.map((y) => ({ year: y, items: all.filter((p) => p.year === y) }));
 ---
 <Layout title="Publications" description="Journal articles, conference contributions and patents of the Suvacı Research Group.">
-  <PageHero title="Publications" lede="The complete, current list of the group's work is kept in the databases below. The archive on this page covers journal articles, conference contributions and patents up to 2016." />
+  <PageHero title="Publications" lede="The complete, current list of the group's work is kept in the databases below. Selected journal articles, conference contributions and patents are listed on this page." />
 
   <section class="band dbs-band">
     <div class="wrap dbs">
@@ -94,6 +94,7 @@ const byYear = years.map((y) => ({ year: y, items: all.filter((p) => p.year === 
   .search input { font: inherit; width: min(100%, 24rem); min-width: 16rem; padding: .55rem .8rem; border: 1px solid var(--hair); }
   .search input:focus { border-color: var(--ink); outline: none; }
   .empty { color: var(--muted); }
+  .year[hidden], li[hidden] { display: none; }
   .year { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 1rem 2rem; padding: 1.8rem 0; border-bottom: 1px solid var(--hair); }
   .year h2 { font-size: 1.9rem; color: var(--cobalt); position: sticky; top: 90px; align-self: start; }
   ol { list-style: none; margin: 0; padding: 0; }
