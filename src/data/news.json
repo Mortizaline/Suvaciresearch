@@ -10,10 +10,10 @@
   ],
   "images": [
    {
-    "src": "/images/birthday-2026-cake.webp",
-    "w": 780,
-    "h": 520,
-    "alt": "Birthday cake"
+    "src": "/images/birthday-cake.svg",
+    "w": 600,
+    "h": 400,
+    "alt": "Illustration of a birthday cake"
    }
   ]
  },
