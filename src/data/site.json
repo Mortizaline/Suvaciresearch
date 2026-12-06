@@ -5,17 +5,43 @@
  "description": "The Suvacı Research Group at Eskişehir Technical University designs powders: controlling particle size, shape and surface chemistry to engineer advanced ceramics and functional materials.",
  "affiliation": "Department of Materials Science and Engineering, Eskişehir Technical University",
  "nav": [
-  {"label": "Research", "href": "/research"},
-  {"label": "People", "href": "/people"},
-  {"label": "Publications", "href": "/publications"},
-  {"label": "Teaching", "href": "/teaching"},
-  {"label": "Awards", "href": "/awards"},
-  {"label": "News", "href": "/news"},
-  {"label": "Contact", "href": "/contact"}
+  {
+   "label": "Research",
+   "href": "/research"
+  },
+  {
+   "label": "People",
+   "href": "/people"
+  },
+  {
+   "label": "Publications",
+   "href": "/publications"
+  },
+  {
+   "label": "Teaching",
+   "href": "/teaching"
+  },
+  {
+   "label": "Awards",
+   "href": "/awards"
+  },
+  {
+   "label": "News",
+   "href": "/news"
+  },
+  {
+   "label": "Contact",
+   "href": "/contact"
+  }
  ],
  "contact": {
   "person": "Prof. Dr. Ender Suvacı",
-  "address": ["Department of Materials Science and Engineering", "Eskişehir Technical University, İki Eylül Campus", "Tepebaşı, Eskişehir 26480", "Türkiye"],
+  "address": [
+   "Department of Materials Science and Engineering",
+   "Eskişehir Technical University, İki Eylül Campus",
+   "Tepebaşı, Eskişehir 26480",
+   "Türkiye"
+  ],
   "email": "esuvaci@eskisehir.edu.tr",
   "phone": "+90 222 323 82 76",
   "phoneHref": "tel:+902223238276",
@@ -23,10 +49,55 @@
   "mapLink": "https://www.google.com/maps/search/?api=1&query=Malzeme+Bilimi+ve+M%C3%BChendisli%C4%9Fi+Fak%C3%BCltesi+Eski%C5%9Fehir"
  },
  "newsSources": [
-  {"id": "pm", "label": "Powder Technology", "name": "Powder Metallurgy Review", "url": "https://www.pm-review.com/feed/"},
-  {"id": "nano", "label": "Nanotechnology", "name": "Nanowerk", "url": "https://www.nanowerk.com/nwfeedcomplete.xml"},
-  {"id": "mat", "label": "Advanced Materials & Ceramics", "name": "AZoM", "url": "https://www.azom.com/rss/news.aspx"},
-  {"id": "bat", "label": "Batteries & Energy Materials", "name": "Batteries News", "url": "https://www.batteriesnews.com/feed/"},
-  {"id": "phys", "label": "Nanoscience Research", "name": "Phys.org", "url": "https://phys.org/rss-feed/nanotech-news/"}
+  {
+   "id": "pm",
+   "label": "Powder Technology",
+   "name": "Powder Metallurgy Review",
+   "url": "https://www.pm-review.com/feed/"
+  },
+  {
+   "id": "nano",
+   "label": "Nanotechnology",
+   "name": "Nanowerk",
+   "url": "https://www.nanowerk.com/nwfeedcomplete.xml"
+  },
+  {
+   "id": "mat",
+   "label": "Advanced Materials & Ceramics",
+   "name": "AZoM",
+   "url": "https://www.azom.com/rss/news.aspx"
+  },
+  {
+   "id": "bat",
+   "label": "Batteries & Energy Materials",
+   "name": "Batteries News",
+   "url": "https://www.batteriesnews.com/feed/"
+  },
+  {
+   "id": "phys",
+   "label": "Nanoscience Research",
+   "name": "Phys.org",
+   "url": "https://phys.org/rss-feed/nanotech-news/"
+  }
+ ],
+ "partners": [
+  {
+   "name": "Eskişehir Technical University",
+   "role": "Host institution",
+   "href": "https://www.eskisehir.edu.tr",
+   "logo": null
+  },
+  {
+   "name": "TÜBİTAK",
+   "role": "Research funding",
+   "href": "https://www.tubitak.gov.tr",
+   "logo": null
+  },
+  {
+   "name": "ENTEKNO Materials",
+   "role": "Industry partner",
+   "href": "https://www.enteknomaterials.com",
+   "logo": null
+  }
  ]
 }
