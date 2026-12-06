@@ -10,17 +10,10 @@
   ],
   "images": [
    {
-    "src": "/images/birthday-2026-group.webp",
-    "w": 1400,
-    "h": 788,
-    "alt": "Group members with Prof. Suvacı in his office"
-   },
-   {
     "src": "/images/birthday-2026-cake.webp",
-    "w": 787,
-    "h": 1400,
-    "alt": "A birthday cake presented to Prof. Suvacı",
-    "pos": "50% 72%"
+    "w": 780,
+    "h": 520,
+    "alt": "Birthday cake"
    }
   ]
  },
