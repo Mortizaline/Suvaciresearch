@@ -7,7 +7,7 @@ const types = [
   { id: 'Proceedings', label: 'Conference contributions', one: 'Conference contribution' },
   { id: 'Patents', label: 'Patents', one: 'Patent' },
 ];
-const lists = pubs.lists as Record<string, { text: string; year: number | null; link: string | null }[]>;
+const lists = pubs.lists as Record<string, { text: string; year: number | null; link?: string | null; place?: string }[]>;
 const all = types.flatMap((t) => lists[t.id].map((p) => ({ ...p, type: t.id })));
 const years = [...new Set(all.map((p) => p.year).filter(Boolean))].sort((a, b) => b! - a!);
 const byYear = years.map((y) => ({ year: y, items: all.filter((p) => p.year === y) }));
@@ -30,9 +30,9 @@ const byYear = years.map((y) => ({ year: y, items: all.filter((p) => p.year === 
           <button type="button" data-type="all" aria-pressed="true">All <span>{all.length}</span></button>
           {types.map((t) => <button type="button" data-type={t.id} aria-pressed="false">{t.label} <span>{lists[t.id].length}</span></button>)}
         </div>
-        <label class="search"><span class="visually-hidden">Search publications</span><input type="search" placeholder="Search by author, title or journal" /></label>
+        <label class="search"><span class="visually-hidden">Search publications</span><input type="search" placeholder="Search by title or topic" /></label>
       </div>
-      <p class="empty" hidden>Nothing matches this search. Try an author's surname or a material, such as ZnO.</p>
+      <p class="empty" hidden>Nothing matches this search. Try a material or method, such as ZnO or hydrothermal.</p>
       {byYear.map((g) => (
         <section class="year">
           <h2>{g.year}</h2>
@@ -40,7 +40,7 @@ const byYear = years.map((y) => ({ year: y, items: all.filter((p) => p.year === 
             {g.items.map((p) => (
               <li data-type={p.type}>
                 <p>{p.text}</p>
-                <p class="meta">{types.find((t) => t.id === p.type)!.one}{p.link && <> · <a href={p.link} target="_blank" rel="noopener">Read the article</a></>}</p>
+                <p class="meta">{types.find((t) => t.id === p.type)!.one}{p.place && <>, {p.place}</>}{p.link && <> · <a href={p.link} target="_blank" rel="noopener">Google Scholar</a></>}</p>
               </li>
             ))}
           </ol>
