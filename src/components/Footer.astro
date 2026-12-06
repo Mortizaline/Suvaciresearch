@@ -1,0 +1,36 @@
+---
+import site from '../data/site.json';
+---
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div class="id">
+      <img src="/images/logo-192.png" alt="Suvacı Research Group, Eskişehir Technical University" width="88" height="88" />
+      <p><span class="name">Suvacı Research Group</span><br />{site.affiliation}</p>
+    </div>
+    <div>
+      <p class="head">Visit</p>
+      <p>{site.contact.address.map((l) => <>{l}<br /></>)}</p>
+    </div>
+    <div>
+      <p class="head">Write or call</p>
+      <p><a href={`mailto:${site.contact.email}`}>{site.contact.email}</a><br /><a href={site.contact.phoneHref}>{site.contact.phone}</a></p>
+      <p class="head">Pages</p>
+      <p class="pages">{[...site.nav, { label: 'Alumni', href: '/alumni' }].map((n) => <a href={n.href}>{n.label}</a>)}</p>
+    </div>
+  </div>
+  <div class="wrap base">© {new Date().getFullYear()} Suvacı Research Group, Eskişehir Technical University</div>
+</footer>
+
+<style>
+  .site-footer { background: var(--paper); border-top: 1px solid var(--ink); padding: 4rem 0 2rem; font-size: .95rem; color: var(--graphite); margin-top: 0; }
+  .cols { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 2.5rem; }
+  @media (max-width: 800px) { .cols { grid-template-columns: 1fr; } }
+  .id { display: flex; gap: 1.2rem; align-items: flex-start; }
+  .id img { width: 88px; height: 88px; flex: none; }
+  .name { font-family: var(--serif); font-size: 1.2rem; color: var(--ink); }
+  .head { color: var(--muted); margin: 0 0 .3rem; }
+  .pages { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+  a { color: var(--ink); text-decoration: none; }
+  a:hover { color: var(--cobalt); }
+  .base { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--hair); color: var(--muted); font-size: .85rem; }
+</style>

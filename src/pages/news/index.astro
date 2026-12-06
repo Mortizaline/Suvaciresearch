@@ -1,0 +1,36 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+import news from '../../data/news.json';
+const items = [...news].sort((a, b) => b.year - a.year);
+---
+<Layout title="News" description="Workshops, schools, events and activities of the Suvacı Research Group.">
+  <PageHero title="News" lede="Workshops, schools, events and activities of the Suvacı Research Group." />
+  <section class="band">
+    <ul class="wrap list">
+      {items.map((n) => (
+        <li>
+          <a href={`/news/${n.slug}`}>
+            {n.images[0] && <img src={n.images[0].src} alt="" width={n.images[0].w} height={n.images[0].h} loading="lazy" />}
+            <div>
+              <time>{n.date}</time>
+              <h2>{n.title}</h2>
+              <p set:html={n.paragraphs[0].replace(/<[^>]+>/g, '').slice(0, 220) + (n.paragraphs[0].length > 220 ? '…' : '')} />
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Layout>
+<style>
+  .list { list-style: none; padding: 0; margin-top: 0; }
+  li { border-bottom: 1px solid var(--hair); }
+  a { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 2.5rem; padding: 2rem 0; text-decoration: none; color: var(--ink); }
+  img { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
+  time { color: var(--muted); font-size: .92rem; }
+  h2 { font-size: 1.7rem; margin: .3rem 0 .7rem; }
+  a:hover h2 { color: var(--cobalt); }
+  p { color: var(--graphite); max-width: 60ch; }
+  @media (max-width: 760px) { a { grid-template-columns: 1fr; gap: 1rem; } }
+</style>

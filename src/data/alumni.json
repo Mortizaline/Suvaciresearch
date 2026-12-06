@@ -1,0 +1,380 @@
+{
+ "phd": [
+  {
+   "name": "Yasemin Çelik",
+   "title": "Production of graphene-based materials and their potential applications",
+   "date": "February 2015",
+   "year": 2015,
+   "profile": "https://www.linkedin.com/profile/view?id=174025387&authType=NAME_SEARCH&authToken=Mp91&locale=tr_TR&trk=tyah&trkInfo=clickedVertical%3Amynetwork%2Cidx%3A1-1-1%2CtarId%3A1436532250082%2Ctas%3Ayasemin%20%C3%A7elik"
+  },
+  {
+   "name": "A. Murat Avci",
+   "title": "Şekil kontrollü NaNbO<sub>3</sub> ve SrTiO<sub>3</sub> elektroseramik tozlarının ergimiş tuz yöntemiyle üretilmesi",
+   "date": "June 2012",
+   "year": 2012,
+   "profile": "https://www.linkedin.com/profile/view?id=68116085&authType=NAME_SEARCH&authToken=V0Y1&locale=tr_TR&trk=tyah&trkInfo=clickedVertical%3Amynetwork%2Cidx%3A1-3-3%2CtarId%3A1436532334357%2Ctas%3Amurat%20avci"
+  },
+  {
+   "name": "Betül Yıldız",
+   "title": "Diopsit Esaslı Duvar Karosu Sır ve Angoplarının Geliştirilmesi",
+   "date": "September 2010",
+   "year": 2010,
+   "profile": null
+  },
+  {
+   "name": "İ. Özgür Özer",
+   "title": "Çinko Oksitli Varistörlerde Yönlenme Gelişimi, Evrik Sınırların Yönlenme Gelişimine Etkisi ve Yönlenme ile Elektriksel Özelliklerin İlişkisi",
+   "date": "June 2010",
+   "year": 2010,
+   "profile": "https://academy.anadolu.edu.tr/display.asp?kod=1&acc=ismailoo"
+  },
+  {
+   "name": "Neslihan Tamsü",
+   "title": "Parlatılmış Porselen Karonun Lekelenme Direncinin Arttırılmasına Yönelik Çalışmalar",
+   "date": "April 2010",
+   "year": 2010,
+   "profile": "https://www.linkedin.com/profile/view?id=68116871&authType=NAME_SEARCH&authToken=2A-v&locale=tr_TR&trk=tyah&trkInfo=clickedVertical%3Amynetwork%2Cidx%3A1-1-1%2CtarId%3A1436532850999%2Ctas%3Aneslihan%20tams"
+  }
+ ],
+ "msc": [
+  {
+   "name": "Yasemin Güldoğan",
+   "title": "Bayer Gibsiti ve Alüminyum Tuzlarından Yüksek Saflıkta Alüminyum Hidroksit ve Alümina Üretimi",
+   "date": "2014",
+   "year": 2014,
+   "profile": null
+  },
+  {
+   "name": "İ. Gözde Tuncolu",
+   "title": "Hidrotermal Yöntemle (SnO₂)XZnO(1-X) Sentezlenmesi ve İnce Film Hedef Malzemesi Üretimi",
+   "date": "2014",
+   "year": 2014,
+   "profile": null
+  },
+  {
+   "name": "Cem Açıksarı",
+   "title": "Gaz Sensörü Üretiminde Hedef Malzeme Olarak Kullanılmak Üzere Yüksek Saflıkta Nano Boyutlu SnO₂ Toz Üretimi",
+   "date": "2014",
+   "year": 2014,
+   "profile": null
+  },
+  {
+   "name": "Uğurcan Özöğüt",
+   "title": "Tasarlanmış Şekle Sahip Çinko Oksit (ZnO) Partiküllerinin Üretimi ve in vitro Toksisitesinin Değerlendirilmesi",
+   "date": "2013",
+   "year": 2013,
+   "profile": null
+  },
+  {
+   "name": "G. Alp Yakaboylu",
+   "title": "Şekil ve Boyut Kontrollü Titanyum Dioksit Partiküllerinin Üretimi",
+   "date": "2011",
+   "year": 2011,
+   "profile": null
+  },
+  {
+   "name": "Ö. Özmen",
+   "title": "Alkali Niyobat Piezoseramik Tozların Yüzey ve Kolloid Kimyasının İncelenmesi",
+   "date": "2011",
+   "year": 2011,
+   "profile": null
+  },
+  {
+   "name": "Kahraman Keskinbora",
+   "title": "Processing of Textured ZnO Based Materials and Characterization of Their Anisotropic Properties",
+   "date": "2010",
+   "year": 2010,
+   "profile": null
+  },
+  {
+   "name": "Gürkan Yılmazoğlu",
+   "title": "Süreç Parametrelerinin Çok Kristalli Plaka Şekilli ZnO Tanelerinin Oluşumuna Etkileri",
+   "date": "2009",
+   "year": 2009,
+   "profile": null
+  },
+  {
+   "name": "Gökçe Yıldırım",
+   "title": "(K<sub>0.5</sub>Na<sub>0.5</sub>)NbO<sub>3</sub> Sisteminin ZnO İlavesi İle Sinterlenmesi",
+   "date": "2008",
+   "year": 2008,
+   "profile": null
+  },
+  {
+   "name": "Yasemin Bozkaya",
+   "title": "Karbon Nanotüp Sentezinde Kullanılmak Üzere Fe-Katkılı Al<sub>2</sub>O<sub>3</sub> Seramik Tozlarının ve Altlıklarının Üretimi",
+   "date": "2008",
+   "year": 2008,
+   "profile": null
+  },
+  {
+   "name": "M. Ozan Özer",
+   "title": "Şekil ve Boyut Kontrollü Çinko Oksit Tozunun Solvothermal Yöntemle Sentezlenmesi",
+   "date": "2006",
+   "year": 2006,
+   "profile": null
+  },
+  {
+   "name": "İ. Özgür Özer",
+   "title": "ZnO ve ZnO Esaslı Seramik Çekirdek Kullanımı ile Mikroyapı Kontrolü",
+   "date": "2004",
+   "year": 2004,
+   "profile": null
+  },
+  {
+   "name": "C. Çağlar",
+   "title": "Kimyasal Yöntemlerle Çok Tabakalı Pigment Sentezi",
+   "date": "2004",
+   "year": 2004,
+   "profile": null
+  }
+ ],
+ "former": [
+  {
+   "name": "Sakhavat Dadashov",
+   "role": "Former Ph.D. Researcher",
+   "photo": {
+    "src": "/images/sakhavat-dadashov.webp",
+    "w": 700,
+    "h": 933
+   },
+   "paragraphs": [
+    "Sakhavat Dadashov received his B.Sc. degree in Chemical Engineering from Baku State University (BSU) in 2014 with high honours and his M.Sc. degree in Chemical Engineering from Eskişehir Technical University in 2021. His master's thesis was awarded the Master's Thesis Award (Best Master's Thesis in Engineering Sciences) of Eskişehir Technical University in 2021. He has also received several academic incentive awards from the Scientific and Technological Research Council of Türkiye (TÜBİTAK).",
+    "He continued his doctoral studies in Chemical Engineering at Eskişehir Technical University as a Türkiye Scholarships recipient. As a researcher in the TÜBİTAK 1004 project led by Prof. Dr. Ender Suvacı, he was responsible for the synthesis of lead-free piezoelectric materials for nanogenerators used in wearable electronics."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/sakhavat-dadashov-5018ba165/?originalSubdomain=tr"
+    },
+    {
+     "label": "ResearchGate",
+     "href": "https://www.researchgate.net/profile/Sakhavat_Dadashov"
+    }
+   ]
+  },
+  {
+   "name": "Gamze Yüksel",
+   "role": "Former Ph.D. Researcher",
+   "photo": {
+    "src": "/images/gamze-yuksel.webp",
+    "w": 700,
+    "h": 600
+   },
+   "paragraphs": [
+    "Gamze Yüksel received her B.Sc. degree with honours from the Department of Chemical Engineering at Anadolu University in 2016 and her M.Sc. degree in Advanced Technologies – Nanotechnology from Eskişehir Technical University in 2019. Her master's research focused on imparting flame-retardant properties to polymers. Master's thesis: <em>“Investigation of the synergist effects of hindered amine light stabilizer (HALS), phosphorus and nanomaterial combinations on the thermal degradation and combustion properties of polypropylene (Engellenmiş Amin Işık Stabilizatörü (HALS), Fosfor ve Nanomalzeme Kombinasyonlarının Polipropilenin Termal Bozunumu ve Yanma Davranışı Üzerindeki Sinerjik Etkilerinin Araştırılması)”</em>.",
+    "During her master's studies, she worked as a researcher in the TÜBİTAK 1002 project <em>“Investigation of the Effect of Hindered Amine Light Stabilizers (HALS) on the UV Resistance and Combustion Behavior of Phosphorus-Based Flame-Retardant Polypropylene (Fosfor Esaslı Güç Tutuşur Katkılı Polipropilenin UV Dayanımı ve Yanma Davranışına Engellenmiş Amin Işık Stabilizatörlerinin (HALS) Etkisinin Araştırılması)”</em>.",
+    "She continued her doctoral studies in the Department of Materials Science and Engineering at Eskişehir Technical University with the support of the YÖK 100/2000 Priority Areas PhD Scholarship Program (Smart and Innovative Materials) and the TÜBİTAK 2211-A General Domestic PhD Scholarship Program. As a researcher in the TÜBİTAK 1004 project led by Prof. Dr. Ender Suvacı, she was responsible for the synthesis of lead-free piezoelectric materials for nanogenerators used in wearable electronics (<a href=\"https://nanosisplatform.net/\" rel=\"noopener\" target=\"_blank\">project page</a>)."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/gamze-y%C3%BCksel-che777gy/"
+    },
+    {
+     "label": "ResearchGate",
+     "href": "https://www.researchgate.net/profile/Gamze-Yueksel"
+    }
+   ]
+  },
+  {
+   "name": "Nisa Ergin",
+   "role": "Former Ph.D. Researcher",
+   "photo": {
+    "src": "/images/nisa-ergin.webp",
+    "w": 700,
+    "h": 467
+   },
+   "paragraphs": [
+    "Nisa Ergin received her B.Sc. degree from the Department of Materials Science and Engineering at Eskişehir Technical University. Her undergraduate thesis was entitled <em>“Development of Single Crystal Piezoceramics for Biomedical Applications”</em>, and she completed an internship at TÜBİTAK in the same field.",
+    "She then began direct doctoral studies (Ph.D. after B.Sc.) in the same department. Her doctoral research was carried out within the 2244 academia–industry collaboration project led by Prof. Dr. Ender Suvacı, entitled <em>“Development of New Generation Cosmetic Formulations Containing Metal Oxide Particles via Utilization of Principles of Surface and Colloid Chemistry”</em>."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/nisa-ergin-61aa6918a/"
+    }
+   ]
+  },
+  {
+   "name": "Nesli Yürük",
+   "role": "Former M.Sc. Researcher",
+   "photo": {
+    "src": "/images/nesli-yuruk.webp",
+    "w": 700,
+    "h": 467
+   },
+   "paragraphs": [
+    "Nesli Yürük received her B.Sc. degree in Materials Science and Engineering from Eskişehir Technical University in 2023, graduating second in her class, and also studied Chemical Engineering as a double major. Her undergraduate thesis, carried out together with her labmate Alper and supported by TÜBİTAK 2209-B, addressed the upgrading of low-purity, low-cost zinc oxide raw material to a purity suitable for the pharmaceutical and cosmetic industries. The project won first place at the 16th Project Fair of Eskişehir Technical University.",
+    "She continued her M.Sc. studies in Materials Science and Engineering at Eskişehir Technical University, where her thesis research focused on KNN-based electroceramic materials."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/nesli-y%C3%BCr%C3%BCk-630072181/?originalSubdomain=tr"
+    }
+   ]
+  },
+  {
+   "name": "Berin Ok",
+   "role": "B.Sc. Graduate (2023)",
+   "photo": {
+    "src": "/images/berin-ok.webp",
+    "w": 700,
+    "h": 932
+   },
+   "paragraphs": [
+    "Berin is graduated from department of Materials Science and Engineering from Eskisehir Technical University in 2023. She successfully completed her degree with a first place ranking. Her bachelor thesis was about Development of Environmentally Friendly New Generation Powder Sunscreen Forms with High UV Protection by Using Unique Plate Structured ZnO. With her thesis project she applied TUBITAK 2209-B Industrial Undergraduate Research Project and her project was selected to receive support from TUBITAK. Also her project was chosen as third in 16th Project Fair and Competition in Eskisehir.<br/>\nDuring her bachelor years, she went to West Pomeranian University of Technology in Szczecin/Poland in 2021. After her graduation she went to Poland again for 3 months for a project. Her project was revolves around the structural modification of a pharmaceutically active compound, along with the identification and determination of its properties.<br/>\nNow she is going to work as a Cosmetic Technologist in Poland. Her main goal in her job is focusing on hair care and anti aging products."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/berin-ok-57a29b180/"
+    }
+   ]
+  }
+ ],
+ "bsc": [
+  {
+   "name": "Buse MUSLU",
+   "year": null
+  },
+  {
+   "name": "Ufuk KOP",
+   "year": null
+  },
+  {
+   "name": "Burcu KURU",
+   "year": null
+  },
+  {
+   "name": "Beyza ARVAS",
+   "year": null
+  },
+  {
+   "name": "Emre ÇAKICIOĞLU",
+   "year": null
+  },
+  {
+   "name": "Cem AÇIKSARI",
+   "year": null
+  },
+  {
+   "name": "N. Burak KİREMİTLER",
+   "year": null
+  },
+  {
+   "name": "Ethem YILDIRIM",
+   "year": null
+  },
+  {
+   "name": "Cevriye GÜNEŞ",
+   "year": null
+  },
+  {
+   "name": "Fırat EKİNCİ",
+   "year": null
+  },
+  {
+   "name": "Yiğit BORAN",
+   "year": null
+  },
+  {
+   "name": "Fatih PİŞKİN",
+   "year": null
+  },
+  {
+   "name": "Hasan YÜNGEVİŞ",
+   "year": null
+  },
+  {
+   "name": "Okan DENİZ",
+   "year": null
+  },
+  {
+   "name": "Umut SAVACI",
+   "year": null
+  },
+  {
+   "name": "Hakan YAVAŞ",
+   "year": null
+  },
+  {
+   "name": "G. Alp YAKABOYLU",
+   "year": null
+  },
+  {
+   "name": "Ayberk ÖZDEN",
+   "year": null
+  },
+  {
+   "name": "Özcan ÖZMEN",
+   "year": null
+  },
+  {
+   "name": "A. Gürkan YILMAZOĞLU",
+   "year": 2007
+  },
+  {
+   "name": "Kahraman KESKİNBORA",
+   "year": 2007
+  },
+  {
+   "name": "Levent TEK",
+   "year": 2006
+  },
+  {
+   "name": "Ayşen TURGAY",
+   "year": 2006
+  },
+  {
+   "name": "Gökçe YILDIRIM",
+   "year": 2005
+  },
+  {
+   "name": "Betül KARADEMİR",
+   "year": 2004
+  },
+  {
+   "name": "Yasemin BOZKAYA",
+   "year": 2003
+  },
+  {
+   "name": "Volkan ÇABUK",
+   "year": 2003
+  },
+  {
+   "name": "Serpil ÇETKİN",
+   "year": 2003
+  },
+  {
+   "name": "M. Ozan ÖZER",
+   "year": 2003
+  },
+  {
+   "name": "Özge ACARBAŞ",
+   "year": 2002
+  },
+  {
+   "name": "Nevin ÖZDEMİR",
+   "year": 2002
+  }
+ ],
+ "photos": [
+  {
+   "src": "/images/grup-fotosu.webp",
+   "w": 1256,
+   "h": 572
+  },
+  {
+   "src": "/images/imgp3698.webp",
+   "w": 1600,
+   "h": 1064
+  },
+  {
+   "src": "/images/whatsapp-image-2024-02-14-at-16-30-55.webp",
+   "w": 1600,
+   "h": 1200
+  }
+ ]
+}

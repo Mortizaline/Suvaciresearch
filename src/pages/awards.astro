@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import awards from '../data/awards.json';
+---
+<Layout title="Awards" description="National and international awards and fellowships of Prof. Dr. Ender Suvacı and the Suvacı Research Group.">
+  <PageHero title="Awards and fellowships" lede="National and international awards, fellowships and best poster awards received by Prof. Dr. Ender Suvacı and the group between 1994 and 2014." />
+  {awards.groups.map((g, i) => (
+    <section class:list={['band', { wash: i % 2 === 1 }]}>
+      <div class="wrap">
+        <div class="sec-head"><h2>{g.category}</h2><p>{g.description}</p></div>
+        <ul class="ruled">
+          {g.items.map((a) => <li><span class="year">{a.year}</span><p>{a.title}</p></li>)}
+        </ul>
+      </div>
+    </section>
+  ))}
+</Layout>
+<style>
+  .ruled li { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: .3rem 2rem; padding: 1.1rem 0; }
+  .year { font-family: var(--serif); font-size: 1.25rem; color: var(--cobalt); }
+  .ruled p { margin: 0; max-width: 70ch; }
+  @media (max-width: 560px) { .ruled li { grid-template-columns: 1fr; } }
+</style>

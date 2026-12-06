@@ -1,0 +1,36 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import news from '../../data/news.json';
+export function getStaticPaths() {
+  return news.map((n) => ({ params: { slug: n.slug }, props: { n } }));
+}
+const { n } = Astro.props;
+const text = n.paragraphs[0].replace(/<[^>]+>/g, '').slice(0, 160);
+---
+<Layout title={n.title} description={text} image={n.images[0]?.src}>
+  <article class="wrap article">
+    <a class="back" href="/news">All news</a>
+    <time>{n.date}</time>
+    <h1>{n.title}</h1>
+    <div class="body">
+      {n.paragraphs.map((p) => p.startsWith('<ul') || p.startsWith('<ol') ? <Fragment set:html={p} /> : <p set:html={p} />)}
+    </div>
+    {n.images.length > 0 && (
+      <div class="gallery">
+        {n.images.map((im) => <a href={im.src} target="_blank" rel="noopener"><img src={im.src} alt="" width={im.w} height={im.h} loading="lazy" /></a>)}
+      </div>
+    )}
+  </article>
+</Layout>
+<style>
+  .article { padding-block: clamp(2.5rem, 7vw, 5rem); }
+  .back { display: inline-block; margin-bottom: 2rem; color: var(--muted); text-decoration: none; }
+  .back::before { content: '← '; }
+  .back:hover { color: var(--cobalt); }
+  time { display: block; color: var(--muted); }
+  h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); max-width: 22ch; margin: .4rem 0 2rem; }
+  .body { max-width: 68ch; font-size: 1.08rem; padding-top: 2rem; border-top: 1px solid var(--ink); }
+  .body :global(ul) { padding-left: 1.2rem; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 1rem; margin-top: 3rem; }
+  .gallery img { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
+</style>

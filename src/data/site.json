@@ -1,0 +1,32 @@
+{
+ "name": "Suvacı Research Group",
+ "short": "SRG",
+ "tagline": "Powder Technology and Powder Design",
+ "description": "The Suvacı Research Group at Eskişehir Technical University designs powders: controlling particle size, shape and surface chemistry to engineer advanced ceramics and functional materials.",
+ "affiliation": "Department of Materials Science and Engineering, Eskişehir Technical University",
+ "nav": [
+  {"label": "Research", "href": "/research"},
+  {"label": "People", "href": "/people"},
+  {"label": "Publications", "href": "/publications"},
+  {"label": "Teaching", "href": "/teaching"},
+  {"label": "Awards", "href": "/awards"},
+  {"label": "News", "href": "/news"},
+  {"label": "Contact", "href": "/contact"}
+ ],
+ "contact": {
+  "person": "Prof. Dr. Ender Suvacı",
+  "address": ["Department of Materials Science and Engineering", "Eskişehir Technical University, İki Eylül Campus", "Tepebaşı, Eskişehir 26480", "Türkiye"],
+  "email": "esuvaci@eskisehir.edu.tr",
+  "phone": "+90 222 323 82 76",
+  "phoneHref": "tel:+902223238276",
+  "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d393.7741234207!2d30.535947117753054!3d39.815735820334005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cc3fd105571ded%3A0x1d184dc2320e2ded!2sMalzeme%20Bilimi%20Ve%20M%C3%BChendisli%C4%9Fi%20Fak%C3%BCltesi!5e1!3m2!1sen!2str!4v1769683166354!5m2!1sen!2str",
+  "mapLink": "https://www.google.com/maps/search/?api=1&query=Malzeme+Bilimi+ve+M%C3%BChendisli%C4%9Fi+Fak%C3%BCltesi+Eski%C5%9Fehir"
+ },
+ "newsSources": [
+  {"id": "pm", "label": "Powder Technology", "name": "Powder Metallurgy Review", "url": "https://www.pm-review.com/feed/"},
+  {"id": "nano", "label": "Nanotechnology", "name": "Nanowerk", "url": "https://www.nanowerk.com/nwfeedcomplete.xml"},
+  {"id": "mat", "label": "Advanced Materials & Ceramics", "name": "AZoM", "url": "https://www.azom.com/rss/news.aspx"},
+  {"id": "bat", "label": "Batteries & Energy Materials", "name": "Batteries News", "url": "https://www.batteriesnews.com/feed/"},
+  {"id": "phys", "label": "Nanoscience Research", "name": "Phys.org", "url": "https://phys.org/rss-feed/nanotech-news/"}
+ ]
+}

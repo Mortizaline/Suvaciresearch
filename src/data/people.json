@@ -1,0 +1,80 @@
+{
+ "head": {
+  "name": "Prof. Dr. Ender Suvacı",
+  "role": "Head of the Group",
+  "title": "Professor of Materials Science · Eskişehir Technical University",
+  "photo": {
+   "src": "/images/ender-suvaci.webp",
+   "w": 900,
+   "h": 600
+  },
+  "bio": [
+   "Ender Suvaci is a Professor of Materials Science at Eskişehir Technical University in Turkey. Ender received his B.Sc. degree in Metallurgical Engineering from Middle East Technical University (METU) in 1993. He completed M.Sc. & Ph.D. studies in Materials Science at the Pennsylvania State University in 1996 & 1999, respectively.",
+   "He received XEROX (best Ph.D. thesis in Materials Science) Award in 1999 at Penn State. Due to his outstanding research activities, he gained many awards both nationally & internationally which include METU Prof. Dr. Mustafa Parlar Education & Research Foundation Technology Incentive & Anadolu University Science & Technology Incentive Awards in 2002, TÜBİTAK (The Scientific & Technological Research Council) Incentive, Turkish Academy of Sciences (TÜBA) & Outstanding Young Investigator Awards in 2006 & 2007.",
+   "Dr. Suvaci was Visiting Scientist at Darmstadt University of Technology (TUD) in Germany as Alexander von Humboldt Research Fellow for 18 months. Ender is a founder of many social groups. He is co-founder & ex-officer of The Materials Science Club at METU. He was President & Vice-President of Turkish Student Association & International Student Council at Penn State."
+  ],
+  "links": [
+   {
+    "label": "E-mail",
+    "href": "mailto:esuvaci@eskisehir.edu.tr"
+   },
+   {
+    "label": "LinkedIn",
+    "href": "https://www.linkedin.com/in/ender-suvac%C4%B1-58691119"
+   },
+   {
+    "label": "Google Scholar",
+    "href": "https://scholar.google.com/citations?user=vVYeGXgAAAAJ&hl=en"
+   }
+  ]
+ },
+ "members": [
+  {
+   "name": "Beytullah Göl",
+   "role": "Ph.D. Student",
+   "initials": "BG",
+   "bio": "Beytullah Göl is a Ph.D. student in Electronics and Computer Engineering at Bilecik Şeyh Edebali University. He received his B.Sc. degree in Electrical and Electronics Engineering from Kahramanmaraş Sütçü İmam University, where his undergraduate project was supported by TÜBİTAK.",
+   "interests": "Telemetry systems for electric vehicles, AI modeling, machine learning and deep learning, and electroceramics.",
+   "links": [
+    {
+     "label": "Google Scholar",
+     "href": "https://scholar.google.com/citations?user=tLQ0WEoAAAAJ&hl=en"
+    },
+    {
+     "label": "Undergraduate Project (KSÜ)",
+     "href": "https://dishekimligi.ksu.edu.tr/default?DId=9084&MI=9709&sayfa=29"
+    }
+   ]
+  },
+  {
+   "name": "Onur Özgür Erkarslan",
+   "role": "M.Sc. Student",
+   "initials": "OÖE",
+   "bio": "Onur Özgür Erkarslan is an M.Sc. student in the Department of Materials Science and Engineering at Eskişehir Technical University. He received his B.Sc. degree in Materials Science and Engineering.",
+   "interests": "Batteries and electroceramics.",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/onurozgurerkarslan/"
+    }
+   ]
+  },
+  {
+   "name": "Morteza Nourani",
+   "role": "M.Sc. Student",
+   "photo": {
+    "src": "/images/morteza-nourani.webp",
+    "w": 513,
+    "h": 475
+   },
+   "bio": "Morteza Nourani is an M.Sc. student in the Department of Materials Science and Engineering at Eskişehir Technical University. He holds B.Sc. degrees in Computer Engineering and Physics.",
+   "interests": "Nanotechnology, powder technology, advanced ceramics and data analysis.",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/morteza-nourani-b08197169/"
+    }
+   ]
+  }
+ ]
+}

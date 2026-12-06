@@ -1,0 +1,10 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+---
+<Layout title="Page not found">
+  <PageHero title="This page does not exist" lede="The address may have changed when the site moved. The pages below cover everything the old site had.">
+    <p class="links"><a class="button solid" href="/">Home</a> <a class="button" href="/research">Research</a> <a class="button" href="/people">People</a> <a class="button" href="/publications">Publications</a></p>
+  </PageHero>
+</Layout>
+<style>.links { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 2rem; }</style>

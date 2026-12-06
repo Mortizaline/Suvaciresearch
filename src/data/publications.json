@@ -1,0 +1,587 @@
+{
+ "databases": [
+  {
+   "name": "Web of Science",
+   "desc": "Indexed journal articles and citation records.",
+   "href": "https://www.webofscience.com/wos/author/record/2101830"
+  },
+  {
+   "name": "Google Scholar",
+   "desc": "Full publication list, citations and h-index.",
+   "href": "https://scholar.google.com/citations?user=vVYeGXgAAAAJ&hl=en"
+  },
+  {
+   "name": "ResearchGate",
+   "desc": "Publications, full texts and research updates.",
+   "href": "https://www.researchgate.net/profile/Ender-Suvaci"
+  }
+ ],
+ "lists": {
+  "Articles": [
+   {
+    "text": "Akkoyun, M.; Suvaci, E., Effects of TiO2, ZnO, and Fe3O4 nanofillers on rheological behavior, microstructure, and reaction kinetics of rigid polyurethane foams. Journal of Applied Polymer Science, 133(28), 10.1002/app.43658 (JUL 2016)",
+    "year": 2016,
+    "link": "http://onlinelibrary.wiley.com/doi/10.1002/app.43658/abstract"
+   },
+   {
+    "text": "Y. Çelik, A. Çelik, E. Flahaut, E. Suvaci, Anisotropic mechanical and functional properties of graphene-based alumina matrix nanocomposites. Journal of The European Ceramic Society, 36(8), 2075-2086 (JUL 2016)",
+    "year": 2016,
+    "link": "http://www.sciencedirect.com/science/article/pii/S0955221916300838"
+   },
+   {
+    "text": "Aciksari, C.; Tuncolu, I. G.; Suvaci, E.; Ozel, E.; Kaya, P.; Rembeza, S.; Rembeza, E.; Plotnikova, E.; Kosheleva, N.,The Role of Cation Concentration on Particle Formation Mechanism during Hydrothermal Synthesis of Nanosized Tin Oxide (SnO2). Journal of The Australian Ceramic Society, 52(1), 60-71 (2016)",
+    "year": 2016,
+    "link": null
+   },
+   {
+    "text": "Meghdad Palizdara, Chris M. Fancher, Tim P. Comyn, Tim J. Stevenson, Stephen F. Poterala, Gary L. Messing, Ender Suvaci, Annette P. Kleppe, Andrew J. Jephcoat, Andrew J. Bell, Characterization of thick bismuth ferrite–lead titanate films processed by tape casting and templated grain growth. Journal of The European Ceramic Society, 35(16), 4453-4458 (DEC 2015)",
+    "year": 2015,
+    "link": "http://www.sciencedirect.com/science/article/pii/S0955221915301199"
+   },
+   {
+    "text": "Tuncolu, I. G., Aciksari, C., Suvaci, E., Ozel, E., Rembeza, S. I., Rembeza, E. S., Plotnikova, E. Y., Kosheleva, N. N., Svistova, T. V., Synthesis of Zn2SnO4 powders via hydrothermal method for ceramic targets. Journal of The European Ceramic Society, 35(14), 3885-3892 (NOV 2015).",
+    "year": 2015,
+    "link": "http://www.sciencedirect.com/science/article/pii/S0955221915300480"
+   },
+   {
+    "text": "Gençten, M., Dönmez, K. B., Şahin, Y., Pekmez, K., & Suvacı, E., Voltammetric and electrochemical impedimetric behavior of silica-based gel electrolyte for valve-regulated lead-acid battery. Journal of Solid State Electrochemistry, 18(9), 2469-2479 (SEP 2014).",
+    "year": 2014,
+    "link": null
+   },
+   {
+    "text": "Rembeza, S. I., Kosheleva, N. N., Rembeza, E. S., Svistova, T. V., Plotnikova, E. Y., Suvaci, E., Özel, E., Tuncolu,G., Açiksari, C., Synthesis of compositionally different multicomponent metal-oxide films (SnO2) x (ZnO) 1− x (x= 1–0.5). Semiconductors, 48(8), 1118-1122 (AUG 2014).",
+    "year": 2014,
+    "link": null
+   },
+   {
+    "text": "Celik, Y., Suvacı, E., Weibel, A., Peigney, A., Flahaut E., Texture development in Fe-doped alumina ceramics via templated grain growth and their application to carbon nanotube growth, Journal of the European Ceramic Society 33 6 1093-1100 (JUN 2013).",
+    "year": 2013,
+    "link": null
+   },
+   {
+    "text": "Akdemir, S., Özel, E., & Suvacı, E., Stability of zircon pigments in water and diethylene glycol media: The case of turquoise V–ZrSiO 4. Ceramics International, 39(2), 1909-1915 (MAR 2013).",
+    "year": 2013,
+    "link": null
+   },
+   {
+    "text": "Suvaci, E., Celik, Y., Weibel, A., Peigney, A., & Flahaut, E., Organized growth of carbon nanotubes on Fe-doped alumina ceramic substrates. Carbon, 50(8), 3092-3095 (JUL 2012).",
+    "year": 2012,
+    "link": null
+   },
+   {
+    "text": "Isik, K., Koparal, A. T., Yilmazoglu, A. G., Podlogar, M., Suvaci E., ‘’Zinc oxide nanoparticles produces reactive oxygen species in Chinese hamster cell (V79 379A): implications for ZnO nanoparticles toxicity, Wiley Blackwell 278 397-397 (JUN 2011).",
+    "year": 2011,
+    "link": null
+   },
+   {
+    "text": "Akdemir S, Ozel E, Suvaci E, ‘'Solubility of blue CoAl2O4 ceramic pigments in water and diethylene glycol media’, Ceramics International 37 3 863-870 (APR 2011).",
+    "year": 2011,
+    "link": null
+   },
+   {
+    "text": "Ceylan A, Suvaci E, Mandal H, ‘Role of organic additives on non-aqueous tape casting of SiAlON ceramics ‘,Journal of the European Ceramic Society 31 1-2 167-173 (JAN-FEB 2011).",
+    "year": 2011,
+    "link": null
+   },
+   {
+    "text": "Keskinbora K, Suzuki Tohru S., Ozer I. Ozgur; Sakka Y, Suvaci E, ‘Hybrid processing and anisotropic sintering shrinkage in textured ZnO ceramics’ Science and Technology of Advanced Materials 11 6 065006 (DEC 2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Saha N; Keskinbora K, Suvaci E, Basu, B, ‘Sintering, microstructure, mechanical, and antimicrobial properties of HAp-ZnO biocomposites ‘ , Journal of Biomedical Materials Research Part B-Applied Biomaterials 95B 2 430-440 (NOV 2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Celik Y, Suvaci E, Flahaut E, Weibel A, Peigney A, ‘Application of Homogeneously Precipitated Nanosized Fe-Doped Alumina Powders to Carbon Nanotube Growth’, Journal of the American Ceramic Society 93 11 3732-3739 (NOV 2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Tamsu N, ‘The role of viscosity on microstructure development and stain resistance in porcelain stoneware tiles ‘,Journal of the European Ceramic Society 30 15 3071-3077 (NOV 2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Ozer I. O, Suvaci E, Bernik S, ‘Microstructure-property relationship in textured ZnO-based varistors‘,Acta Materialia 58 12 4126-4136 (JUL 2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Richter T, Schuh C, Suvaci E, Moos R, ‘Single crystal growth in PMN-PT and PMN-PZT ‘, Journal of Materials Science 44 (7) 1757-1763 (APR 2009).",
+    "year": 2009,
+    "link": null
+   },
+   {
+    "text": "Richter T, Schuh C, Moos R, Suvacı E, ‘Single crystal growth and texturing of lead-based piezoelectric ceramics via templated grain growth process’, Functional Materials Letters 1 (2) 127-132 (SEP 2008).",
+    "year": 2008,
+    "link": null
+   },
+   {
+    "text": "Richter T, Denneler S, Schuh C, Suvaci E, Moos Ralf, ‘Textured PMN-PT and PMN-PZT’, Journal of the American Ceramic Society 91 (3) 929-933 (MAR 2008).",
+    "year": 2008,
+    "link": null
+   },
+   {
+    "text": "Ceylan A, Suvaci E, Mandal H, ‘Utilization of a phosphate ester as a dispersant for SiAlON based ceramics ‘,Materials Science Forum 554 71-77 (2007).",
+    "year": 2007,
+    "link": null
+   },
+   {
+    "text": "Kushan S. R; Tamsu N, Acikbas N. C, Suvaci E, Mandal H, ‘Textured alpha-SiAlON ceramics via templated grain growth’, Nitrides and Oxynitrides III Materials Science Forum 554 79-84 (2007).",
+    "year": 2007,
+    "link": null
+   },
+   {
+    "text": "Acarbas O, Suvaci E, Dogan A, ‘Preparation of nanosized tin oxide (SnO2) powder by homogeneous precipitation , Ceramics International 33 4 537-542 (2007).",
+    "year": 2007,
+    "link": null
+   },
+   {
+    "text": "Granzow T, Suvaci E, Kungl H, M. J, ‘Deaging of heat-treated iron-doped lead zirconate titanate ceramics’, Applied Physics Letters 89 26 262908 (DEC 25 2006).",
+    "year": 2006,
+    "link": null
+   },
+   {
+    "text": "Dogan A, Gunkaya G, Suvaci E, Niederberger M, ‘Electrophoretic deposition of nano-sized BaTiO3’, Journal of Materıals Scıence 41 24 8196-8201 (DEC 2006).",
+    "year": 2006,
+    "link": null
+   },
+   {
+    "text": "Acikbas N Calis, Suvaci E, Mandal H, ‘Fabrication of functionally graded SiAlON ceramics by tape casting’, Journal of the Amerıcan Ceramıc Socıety 89 10 3255-3257 (OCT 2006).",
+    "year": 2006,
+    "link": null
+   },
+   {
+    "text": "Adair JH, Crampo J, Mandanas MM, Suvaci E, ‘The role of material chemistry in processing BaTiO3 in aqueous suspensions’, Journal of the Amerıcan Ceramıc Socıety 89 6 1853-1860 (JUN 2006).",
+    "year": 2006,
+    "link": null
+   },
+   {
+    "text": "Ozer IO, Suvaci E, Karademir B, Missiaen JM, Carry CP, Bouvard D, ‘Anisotropic sintering shrinkage in alumina ceramics containing oriented platelets’, Journal of the American Ceramic Society 89 6 (JUN 2006).",
+    "year": 2006,
+    "link": null
+   },
+   {
+    "text": "Dogan A, Gunkaya G, Suvaci E, Niederberger M, ‘Electrophoretic deposition of nanocrystalline BaTiO3 in ethanol medium’, Electrophoretic Depositon: Fundamentals and Applications II Key Engineering Materials 314 133-139 (2006).",
+    "year": 2006,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Ozer IO, ‘Processing of textured zinc oxide varistors via templated grain growth’ Journal of the European Ceramic Society 25 9 (JUN 2005).",
+    "year": 2005,
+    "link": null
+   },
+   {
+    "text": "Messing GL, Trolier-McKinstry S, Sabolsky EM, Duran C, Kwon S, Brahmaroutu B, Park P, Yilmaz H, Rehrig PW, Eitel KB, Suvaci E, Seabaugh M, Oh KS, ‘Templated grain growth of textured piezoelectric ceramics’ Critical Reviews in Solid State and Materials Sciences 29 2 45-96 (2004).",
+    "year": 2004,
+    "link": null
+   },
+   {
+    "text": "Acarbas O, Suvaci E, Dogan A, ‘Synthesis of nanosized tin oxide (SnO2) particles via homogeneous precipitation’, Euro Ceramics vııı, pts 1-3 Key Engineerıng Materials 264-268 1205-1208 Part 1-3 (2004).",
+    "year": 2004,
+    "link": null
+   },
+   {
+    "text": "Ozdemir N, Suvaci E, ‘Dopant effects on sintering and microstructure development in zinc oxide-based electroceramics’, Euro Ceramics vııı, pts 1-3 Key Engineerıng Materials 264-268 1269-1272 Part 1-3 (2004).",
+    "year": 2004,
+    "link": null
+   },
+   {
+    "text": "Dogan A, Suvaci E, Gunkaya G, Uzgur E, ‘Electrophoretic deposition of ZnO’, Euro Ceramics vııı, pts 1-3 Key Engineering Materials, 264-268 269-272 Part 1-3 (2004).",
+    "year": 2004,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Ozer IO; Dogan A, ‘Textured ZnO-Based varistors via templated grain growth’ , Euro Ceramıcs vııı, pts 1-3 Key Engineering Materials, 264-268 297-300 Part 1-3 (2004).",
+    "year": 2004,
+    "link": null
+   },
+   {
+    "text": "Dogan A, Suvaci E, Gunkaya G, Uzgur E, ‘Electrophoretic deposition of ZnO thin film in aqueous media’ , Nanoengineered Nanofibrous Materials Nato Science Series, Series ıı: Mathematics, Physics and Chemistry 169 385-389 (2004).",
+    "year": 2004,
+    "link": null
+   },
+   {
+    "text": "Moon J, Suvaci E, Morrone A, Costantino SA, Adair JH, ‘Formation mechanisms and morphological changes during the hydrothermal synthesis of BaTiO3 particles from a chemically modified, amorphous titanium (hydrous) oxide precursor’, Journal of the European Ceramic Society 23 12 2153-2161 (NOV 2003).",
+    "year": 2003,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Dogan A, Anderson J, Adair JH, ‘Hydrothermal synthesis of lead titanate and lead zirconate titanate electroceramic particles’, Chemical Engineering Communications 190 5-8 843-852 (MAY-AUG 2003).",
+    "year": 2003,
+    "link": null
+   },
+   {
+    "text": "Uzgur E, Dogan A, Suvaci E, Newnham RE, ‘Computational analysis on cymbal transducer’, Chemical Engineering Communications 190 5-8 853-860 (MAY-AUG 2003).",
+    "year": 2003,
+    "link": null
+   },
+   {
+    "text": "Paek YK, Suvaci E, Messing GL, ‘Preparation and fracture behavior of alumina platelet reinforced alumina-monazite composites’, Materials Transactions 43 12 3262-3265 (DEC 2002).",
+    "year": 2002,
+    "link": null
+   },
+   {
+    "text": "Moon J, Suvaci E, Li T, Costantino SA, Adair JH, ‘Phase development of barium titanate from chemically modified-amorphous titanium (hydrous) oxide precursor’, journal of the european ceramic society 22 6 809-815 PII S0955-2219(01)00391-0 (JUN 2002).",
+    "year": 2002,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Anderson J, Messing GL, Adair JH, ‘Hydrothermal synthesis of tabular perovskite particles’, Euro Ceramics VII, PT 1-3 Key Engineering Materials 206-2 163-166 (2002).",
+    "year": 2002,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Messing GL, ‘Textured alumina ceramics by uniaxial pressing’, Euro Ceramics VII, PT 1-3 Key Engineering Materials 206-2 405-408 (2002).",
+    "year": 2002,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Oh KS, Messing GL, ‘Kinetics of template growth in alumina during the process of templated grain growth (TGG)’, ACTA Materialia 49 11 2075-2081 7 (JUN 22 2001).",
+    "year": 2001,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Messing GL, ‘Seeding of the reaction-bonded aluminum oxide process’, Journal of the American Ceramic Saciety 84 3 657-659 (MAR 2001).",
+    "year": 2001,
+    "link": null
+   },
+   {
+    "text": "Sabolsky EM, Kwon S, Suvaci E, James AR, Messing GL, Trolier-McKinstry S, ’Dielectric and electromechanical properties of 001 -textured (0.68)Pb(Mg1/3Nb2/3)-(O.32)PbTiO3’, Proceedings of the 2001 12th IEEE Internatıonal Symposium on Applıcatıons of Ferroelectrics, Vols I and II 393-396 (2001).",
+    "year": 2001,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Simkovich G, Messing GL, ‘The reaction-bonded aluminum oxide (RBAO) process: II, the solid-state oxidation of RBAO compacts’, Journal of the American Ceramic society 83 8 1845-1852 (AUG 2000).",
+    "year": 2000,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Messing GL, ‘Critical factors in the templated grain growth of textured reaction-bonded alumina’, Journal of the American Ceramic society 83 8 2041-2048 (AUG 2000).",
+    "year": 2000,
+    "link": null
+   },
+   {
+    "text": "Seabaugh MM, Suvaci E, Brahmaroutu B, Messing GL, ‘Modeling anisotropic single crystal growth kinetics in liquid phase sintered alpha-Al(2)O(3)’, Interface Science 8 257-267 (AUG 2000).",
+    "year": 2000,
+    "link": null
+   },
+   {
+    "text": "Adair JH, Suvaci E, ‘Morphological control of particles’, Current Opinion in Colloid & Interface Science 1-2 160-167 (MAR 2000).",
+    "year": 2000,
+    "link": "http://www.sciencedirect.com/science/article/pii/S1359029400000492"
+   },
+   {
+    "text": "Suvaci E, Simkovich G, Messing GL, ‘The reaction-bonded aluminum oxide process: I, the effect of attrition milling on the solid-state oxidation of aluminum powder’, Jurnal of the American Ceramic Society 83 2 299-305 (FEB 2000).",
+    "year": 2000,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Messing GL, ‘Processing parameter effects on the reaction bonding of aluminum oxide process’, Journal Of Materials Science 34 13 3249-3261 (JUL 1 1999).",
+    "year": 1999,
+    "link": null
+   },
+   {
+    "text": "Suvaci E, Seabaugh MM, Messing GL, ‘Reaction-based processing of textured alumina by templated grain growth’, Journal of the European Ceramic Society 19 13-14 2465-2474 (1999).",
+    "year": 1999,
+    "link": null
+   }
+  ],
+  "Proceedings": [
+   {
+    "text": "Avci, A. M., Uysal, O., Özhan, A. E. S., Suvaci, E., Ozel, E., Sahin, Y., ‘’Oxide materials for thin film applications’’, Oral Presentation Science and Applications of Thin Films, Conference and Exhibition (SAFT 2014), Izmır, Turkey (2014).",
+    "year": 2014,
+    "link": null
+   },
+   {
+    "text": "Ozmen, T., Avci, A. M., Uysal, O., Suvaci, E., ‘’Effect of ATH based flame retardant usage in polyester products’’, Oral Presenatition, III. International Ceramic, Glass, Porcelain, Enamel, Glaze and Pigment Congress Proceedings, Eskisehir, Turkey (2014).",
+    "year": 2014,
+    "link": null
+   },
+   {
+    "text": "Suvaci, E., Koparal, A., T., ‘’Mitigating the Problems of Nanosized ZnO via MicNo-Z Particles’’, Oral Presentation, Materials Science and Technology 2014, Pittsburgh, ABD, (2014).",
+    "year": 2014,
+    "link": null
+   },
+   {
+    "text": "Uysal, O., Ortac, K., Erdem, B., Suvaci, E., Kaya, M., Sayer, G., ‘’Effect of Montmorillonite Based Organoclay Addition on the Microstructure of Rigid Polyurethane’’, Poster Presentation, 2014 Polyurethanes Technical Conference, Texas, ABD, (2014).",
+    "year": 2014,
+    "link": null
+   },
+   {
+    "text": "Tamsu, N., Suvaci, E., Özdemir, H., ‘’Development of Stain Resistant Porcelain Tiles via Tailored Viscous Sintering’’, Poster Presentation, International Conference on Sintering 2014, Dresden, Germany, (2014).",
+    "year": 2014,
+    "link": null
+   },
+   {
+    "text": "Aciksari, C., Tuncolu, İ., G., Suvaci, E., Özel, E., ‘’Effects of Hydrothermally Synthesized Targets Properties on Physical and Electrical Properties of Magnetron Sputtered (SnO2)x(ZnO)1-x (x = 0.5-1.0) Films for Gas Sensor Application’’, Poster Presentation, 13th International Ceramic Congress, Montecatini-Terme, Italy, (2014).",
+    "year": 2014,
+    "link": null
+   },
+   {
+    "text": "Tuncolu, İ., G., Aciksari, C., Suvaci, E., Özel, E., ‘’Effects of Hydrothermally Synthesized Powder Properties on Electrical and Optical Properties of Magnetron Sputtered (SnO2)x(ZnO)1-x (x=0.0-0.5) Thin Films’’, Poster Presentation, 13th International Ceramics Congress, Montecatini-Terme, Italy, (2014).",
+    "year": 2014,
+    "link": null
+   },
+   {
+    "text": "Can, S., Demirel, G., Ö., Avci, A., M., Suvaci, E., Özel, E., ‘’The Effect of Barium Carbonate Morphology on the Properties of Barium Titanate’’, Poster Presentation, 13th International Ceramic Congress, Montecatini-Terme, Italy, (2014).",
+    "year": 2014,
+    "link": null
+   },
+   {
+    "text": "Palizdar, M., Mallick, D., Maity, T., Roy, S., Comyn, T. P., Stevenson, T. J., Fancher, C. M., Jones, J. L., Poterala, S. F., Messing, G. L., Suvaci, E., Kleppe A. P., Jehcoat, A. J., Bell, A. J. ‘’ Texture analysis of thick bismuth ferrite lead titanate layers,’’ Applications of Ferroelectrics, International Workshop on Acoustic Transduction Materials and Devices & Workshop on Piezoresponse Force Microscopy (ISAF/IWATMD/PFM) 2014 IEEE International Symposium (2014).",
+    "year": 2014,
+    "link": null
+   },
+   {
+    "text": "Tuncolu, İ., G., Ozogut, U., Aciksari, C., Suvaci, E., Ozel, E., ‘’Role Of Precursor Type Of Zinc Oxide Morphology By Using Hydrothermal Synthesis’’, Poster Presentation, 2013 MRS Fall Meeting & Exhibit, Boston, ABD, (2013).",
+    "year": 2013,
+    "link": null
+   },
+   {
+    "text": "Aciksari, C., Tuncolu, İ., G., Suvaci, E., Ozel, E., ‘’Formation and Growth Mechanism of Nanosized Tin Oxide (SnO2) Powder During Hydrothermal Synthesis’’, Poster Presentation, 2013 MRS Fall Meeting & Exhibit, Boston, ABD, (2013).",
+    "year": 2013,
+    "link": null
+   },
+   {
+    "text": "Tuncolu, İ., G., Aciksari, C., Suvaci, E., Ozel, E., ‘’Hydrothermal Synthesis Of High Purity Nanosized Zinc Oxide (ZnO) Particles For Gas Sensor Applications’’, Poster Presentation, Advanced Materials World Congress, Izmir, Turkey, (2013).",
+    "year": 2013,
+    "link": null
+   },
+   {
+    "text": "Gencten, M., Donmez, K., B., Sahin, Y., Pekmez, K., Suvaci, E., ‘’The Effects of Some Impurities on The Electrochemical Behaviors of Lead Electrode in Gel Electrolyte’’, Poster Presentation, 10th International Electrochemistry Meeting, Konya, Turkey, (2013).",
+    "year": 2013,
+    "link": null
+   },
+   {
+    "text": "Gencten, M., Donmez, K., B., Sahin, Y., Pekmez, K., Suvaci, E., ‘’Electrochemical Behavior of Lead Electrode in Poly-siloxana Based Gel Electrolyte’’, Poster Presentation, 10th International Electrochemistry Meeting, Konya, Turkey, (2013).",
+    "year": 2013,
+    "link": null
+   },
+   {
+    "text": "Palizdar, M., Comyn, T. P., Stevenson, T. J., Walshaw, R., Poterala, S. F., Messing, G. L., Suvaci, E., Kleppe, A. P., Jehcoat, A. J., Bell, A. J., Electric-field-induced phase switching in textured Ba-doped bismuth ferrite lead titanate,’’ Applications of Ferroelectric and Workshop on the Piezoresponse Force Microscopy (ISAF/PFM) 2013 IEEE International Symposium (2013).",
+    "year": 2013,
+    "link": null
+   },
+   {
+    "text": "Gencten, M., Donmez, K., B., Sahin, Y., Suvaci, E., Pekmez, K., ‘’Electrochemical Behavior of Lead Electrode in Gel Electrolyte’’, Poster Presentation, Electrochemıstry 2012, Munich, Germany, (2012).",
+    "year": 2012,
+    "link": null
+   },
+   {
+    "text": "Palizdar, M., Comyn, T. P., Poterala, S. F., Messing, G. L., Suvaci, E., Kleppe, A. P., Jephcoat, A. J., Bell A. J., ‘’Synchrotron texture analysis of thick BiFeO3-PbTiO3 layers synthesised by tape casting using Aurivillius and non-Aurivillius templates’’, Applications of Ferroelectrics held jointly with 2012 European Conference on the Applications of Polar Dielectrics and 2012 International Symp Piezoresponse Force Microscopy and Nanoscale Phenomena in Polar Materials (ISAF/ECAPD/PFM), 2012 Intl Symp (2012).",
+    "year": 2012,
+    "link": null
+   },
+   {
+    "text": "Suvaci, E., ‘’Alumina Technology-Present and Future’’, Oral Presentation (Invited Speaker), American Institute of Physics Conference Proceedings (2012).",
+    "year": 2012,
+    "link": null
+   },
+   {
+    "text": "Isık, K., Koparal, A., T., Suvaci, E., Yilmazoglu, A., G., ‘’ Zinc Oxide Particles Produces Reactive Oxygen Species in Chinese Hamster Cell (V79 379A): Implications for ZnO Particles Toxicity’’, Poster Presentation, Biochemistry for Tomorrow, Torino, Italy, (2011).",
+    "year": 2011,
+    "link": null
+   },
+   {
+    "text": "Ozmen, O., Suvaci, E., ‘’Dissolution Behaviour of (K5Na0.5NbO3) Lead-free Piezoelectric Ceramics in Aqueous Medium’’, Poster Presentation, 12th Conference of the European Ceramic Society, Stockholm, Sweeden, (2011).",
+    "year": 2011,
+    "link": null
+   },
+   {
+    "text": "Yakaboylu, G., A., Suvaci, E., ‘’The Role of Titanium Source on Phase Development and Particle Morphology’’, Poster Presentation, 12th Conference of the European Ceramic Society, Stockholm, Sweeden, (2011).",
+    "year": 2011,
+    "link": null
+   },
+   {
+    "text": "Avci, A., M., Suvaci, E., ‘’Shape Controlled Synthesis of Lead-Free Perovskite-based Electroceramic Particles’’, Poster Presentation, 12th Conference of the European Ceramic Society, Stockholm, Sweeden, (2011).",
+    "year": 2011,
+    "link": null
+   },
+   {
+    "text": "Yakaboylu, G., A., Suvaci, E., ‘’Şekil ve Boyut Kontrollü Titanyum Dioksit Partiküllerinin Sentezi’’, Poster Presentation, 15th International Metallurgy & Materials Congress, Istanbul, Turkey, (2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Ozmen, O., Suvaci, E., ‘’Alkali Niyobat Piezoseramiklerin Yüzey ve Kolloid Kimyasi’’, 15th International Metallurgy & Materials Congress’’, Poster Presentation, Istanbul, Turkey, (2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Unal, D., Turan, S., Suvaci, E., ‘’Determination of Texture Fraction in Fe-Doped Alumina Substrates Used for Production of Carbon Nanotubes by Using Electron Backscattered Diffraction Technique’’, Poster Presentation, 17th International Microscopy Congress - IMC17, Rio de Janerio, Brazil, (2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Avci, A., M., Suvaci, E., ‘’A Novel Method for Synthesizing flake – like Strontium Titanate Particles’’, Poster Presentation, 11th International Conference on Ceramic Processing Science, Zurich, Switzerland, (2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Keskinbora, K., Suvaci, E., Ozer, İ., Ö., Suzuki, T., S., Sakka, Y., ‘’Anisotropic Sintering Behavior in Textured ZnO’’, Oral Presentation, 11th International Conference on Ceramic Processing Science, Zurich, Switzerland, (2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Keskinbora, K., Suvaci, E., ‘’ Texture Property Relationship in ZnO’’, Poster Presentation, Zurich, Switzerland, (2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Ozer, İ., Ö., Suvaci, E., ‘’Microstructure-Property Relationship in Textured ZnO-Based’’, Oral Presentation, Electroceramics XII, Trondheim, Norway, (2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Isık, K., Yilmazoglu, A., G., Koparal, T., Suvaci, E., Ozer, İ., Ö., ‘’ Toxicological Comparison of Nano and Micrometer Particles of ZnO’’, Poster Presentation, Nanotoxicology 2010, Edinburgh, Scotland, (2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Suvaci, E., Yildirim, G., Ozsoy, Ç., Turan, S., ‘’Role of ZnO Addition on Densification and Texture Development in Template Containing (K,Na)NbO3 Lead Free Piezoelectric Ceramics’’, Oral Presentation (Invited Speaker), Electronic Materials and Applications 2010, Orlando, Florida, ABD, (2010).",
+    "year": 2010,
+    "link": null
+   },
+   {
+    "text": "Suvaci, E., Bozkaya, Y., ‘’Nanotube Harvesting Controlled Formation of Nanotubes over Polycrystalline Ceramics via Catalyst Patterning’’, Oral Presentation (Invited Speaker), 11th Int. Conf. of the European Ceramic Society, Krakow, Poland, (2009).",
+    "year": 2009,
+    "link": null
+   },
+   {
+    "text": "Yildirim, G., Suvaci, E., ‘’Texture Development in ZnO Doped (K5Na0.5)NbO3 Piezoelectric Ceramics via Templated Grain Growth’’, Poster Presentation, Piezo2009 Electroceramics for End Users IV, Zakopane, Poland, (2009).",
+    "year": 2009,
+    "link": null
+   },
+   {
+    "text": "Suvaci, E., Simkovich, G., Messing, G. L., ‘’Oxidation and Transport Phenomena in the Reaction-Bonded Aluminum Oxide (RBAO) Process’’, 24th Annual Conference on Composites, Advanced Ceramics, Materials, and Structures-B: Ceramic Engineering and Science Proceedings, Wiley-American Ceramic Society, 240 79 (2009).",
+    "year": 2009,
+    "link": null
+   },
+   {
+    "text": "Ozsoy, Ç., Yurdakul, H., Turan, S., Suvacı, E., ve Yıldırım G. ‘’Electron Microscopy Study of ZnO Added Na5K0.5NbO3 Lead Free Piezoelectric Materials‘’, SERES’09- I. International Ceramic, Glass, Porcelain Enamel, Glaze and Pigment Congress Bildiriler Kitabı, Editör: Karasu, B., Türk Seramik Derneği Yayınları, sayfa 1225 (2009).",
+    "year": 2009,
+    "link": null
+   },
+   {
+    "text": "Unal, D., Turan, S., Suvacı, E., Özer, İ.Ö. ve Yurdakul, H., ‘’Characterization of Microstructure by Using Electron Backscattered Diffraction (EBSD) Technique‘’, SERES’09- I. International Ceramic, Glass, Porcelain Enamel, Glaze and Pigment Congress Bildiriler Kitabı, Editör: Karasu, B., Türk Seramik Derneği Yayınları, sayfa 1226 (2009).",
+    "year": 2009,
+    "link": null
+   },
+   {
+    "text": "Yıldız, B., Suvacı, E., Avcı, A., ve Döğeroğlu, Ş., ‘’Compositional Modification Effects on the Properties of Diopside Based Wall Tile Engobes‘’, SERES’09- I. International Ceramic, Glass, Porcelain Enamel, Glaze and Pigment Congress Bildiriler Kitabı, Editör: Karasu, B., Türk Seramik Derneği Yayınları, sayfa 572-573 (2009).",
+    "year": 2009,
+    "link": null
+   },
+   {
+    "text": "Tamsü, N., Suvacı, E., ve Özdemir, H., ‘’Tailoring Microstructure in Porcelain Stoneware Tiles via Compositional Design‘’, SERES’09- I. International Ceramic, Glass, Porcelain Enamel, Glaze and Pigment Congress Bildiriler Kitabı, Editör: Karasu, B., Türk Seramik Derneği Yayınları, sayfa 454-455 (2009).",
+    "year": 2009,
+    "link": null
+   },
+   {
+    "text": "Celik, Y., Suvaci, E., Flahaut, E., Peigney, A., Weibel, A., ‘’Production of Textured Fe-doped Al2O3 Ceramic Substrates for Carbon Nanotube Growth’’, Poster Presentation, 2nd International Congress on Ceramic, Verona, Italy, (2008).",
+    "year": 2008,
+    "link": null
+   },
+   {
+    "text": "Celik, Y., Suvaci, E., Turan, S., Yurdakul, H., Flahaut, E., Peigney, A., Weibel, A., ‘’ Production of Nanosized alpha-Al2-2xFe2xO3 Particles and Polycrystalline Fe-doped Al2O3 Ceramics for Carbon Nanotube Growth Applications’’, Poster Presentation, 10th International Conference on Ceramic Processing Science, Inuyama, Japan, (2008).",
+    "year": 2008,
+    "link": null
+   },
+   {
+    "text": "Ceylan, A., Suvacı, E., ve Mandal, H., ‘’Utilization of a Phosphate Ester as a Dispersant for SiAlON-based Ceramics‘’, Materials Science Forum (Nitrides and Oxynitrides III) 554 71-77 (2007).",
+    "year": 2007,
+    "link": null
+   },
+   {
+    "text": "Kushan, S. R., Tamsü, N., Acikbaş, N. C., Suvacı, E., ve Mandal, H., ‘’Textured Alpha-SiAlON Ceramics via Templated Grain Growth‘’, Materials Science Forum (Nitrides and Oxynitrides III) 554 79-84 (2007).",
+    "year": 2007,
+    "link": null
+   },
+   {
+    "text": "Kara, F., Acikbas, N., C., Suvaci, E., Mandal, H., ‘’Fabrication of Functionally Gradient SiAlON Ceramics’’, Oral Presentation, Sicilya, Italy, (2006).",
+    "year": 2006,
+    "link": null
+   },
+   {
+    "text": "Ozer, I. O., Karademir, B., Doğan, A., Suvacı, E., Missiaen, J. M., Bouvard D. And Carry, C.P. ‘’Anisotropic Shrinkage in Sintering of Alumina Ceramics with Oriented Platelets‘’, Proceedings of the 4th International Conference on Science, Technology and Applications of Sintering, Grenoble, France, pp. 5-8 (2005).",
+    "year": 2005,
+    "link": null
+   },
+   {
+    "text": "Suvacı, E., ve Messing, G. L. ‘’Tailoring the Microstructure of Advanced Ceramics via Templated Grain Growth (TGG)’’ 11th International Metallurgical and Materials Congress Proceedings CD, 783-789 TMMOB Metalurji Mühendisleri Odası, Ankara (2002).",
+    "year": 2002,
+    "link": null
+   },
+   {
+    "text": "Suvaci, E., Anderson, J. and Adair J.H., \"Hidrotermal Sentez Yoluyla Elektroseramik Toz Üretimi (Hydrothermal Synthesis of Electroceramic Powders), \" Ceramic Congress Proceedings Book, Eds.: Gunay, V. and Yucel, O. , (Turkish Ceramic Society), 21 333-338 (2001), (in Turkish).",
+    "year": 2001,
+    "link": null
+   },
+   {
+    "text": "Suvaci, E., and Messing, G.L. \"Reaksiyonla Bağli Alüminyum Oksit Üretiminde Faz Dönüşümleri ve Mikroyapi Gelisimi (Phase Transformations and Microstructure Development During the Reaction Bonded Aluminum Oxide Process)\", Ceramic Congress Proceedings Book, Eds.: Gunay, V. and Yucel, O., (Turkish Ceramic Society), 21 20-25 (2001), (in Turkish).",
+    "year": 2001,
+    "link": null
+   },
+   {
+    "text": "Suvaci, E., and Messing, G.L. \"Reaksiyonla Bağlı Alüminyum Oksit Üretiminde Oksitlenme Kinetikleri (Oxidation Kinetics During the Reaction Bonded Aluminum Oxide Process) \", Ceramic Congress Proceedings Book, Eds.: Gunay, V. and Yucel, O., (Turkish Ceramic Society), 21 14-19, (2001), (in Turkish).",
+    "year": 2001,
+    "link": null
+   },
+   {
+    "text": "Sabolsky, E.M., Kwon, S., Suvaci, E., James, A.R., Messing, G.L. and Trolier-McKinstry, S. \"Dielectric and Electromechanical Properties of <001> Textured (0.68)Pb(Mg 1/3 Nb 2/3 )-(0.32)PbTiO 3\", ISAF-2000 Proceedings Book. 41-46, (2000).",
+    "year": 2000,
+    "link": null
+   },
+   {
+    "text": "Suvaci, E., and Messing, G.L. \"Texture Development in Reaction-Bonded Alumina (RBAO) Ceramics via Templated Grain Growth \", Ceram . Eng. Sci. Proc. , 21 [4] 71-78, (2000).",
+    "year": 2000,
+    "link": null
+   },
+   {
+    "text": "Suvaci, E., Simkovich, G. and Messing, G.L. \"Oxidation and Transport Phenomena in the Reaction Bonded Aluminum Oxide (RBAO) Process\", Ceram . Eng. Sci. Proc. , 21 [4] 79-86, (2000).",
+    "year": 2000,
+    "link": null
+   },
+   {
+    "text": "Suvacı, E., ve Messing, G. L. ‘’Oxidation, Crystallization and Densification in the Reaction-Bonded Aluminum Oxide (RBAO) Process’’, Ceramic Processing Science-VI (Ceramic Transactions vol.112) Kitabında, Derleyen G.L. Messing, N. Claussen ve S. I. Hirano, sayfa 849-855, The American Ceramic Society, Westerville OH, ABD (2000).",
+    "year": 2000,
+    "link": null
+   },
+   {
+    "text": "Suvacı, E., ve Messing, G. L. ‘’Textured Development in Reaction-Bonded Alumina (RBAO) Ceramics via Templated Grain Growth‘’, Eng. Sci. Proc., 21, [4], pp. 79-86 (2000).",
+    "year": 2000,
+    "link": null
+   },
+   {
+    "text": "Suvacı, E., Simkovich, G. ve Messing, G. L., ‘’Oxidation ve Transport Phenomena in the Reaction-Bonded Aluminum Oxide (RBAO) Process‘’, Eng. Sci. Proc. 21 [4], pp. 79-86 (2000).",
+    "year": 2000,
+    "link": null
+   },
+   {
+    "text": "Suvacı, E., Seabaugh, M. M. ve Messing, G. L. ‘’A Mechanistic Study of Alumina Grain Growth During Templated Grain Growth‘’, Sintering Science and Technology Kitabında (Proceeding of Sintering’99) Edited by R. M. German, G. L. Messing ve R. G. Cornwall, Plenum Press, New York, NY 349-354 (2000).",
+    "year": 2000,
+    "link": null
+   },
+   {
+    "text": "Suvacı, E., and Messing, G.L., \"Alumina Formation by Aluminum Powder Oxidation \", Ceramic Congress Proceedings Book, Eds.: Turan, S., Kara, F. and Putun, E. ( Eskisehir : Anadolu University ) 325-331, (1998).",
+    "year": 1998,
+    "link": null
+   },
+   {
+    "text": "Akdeniz, V., Suvaci, E., Sahinoglu, C.E. and Sahin, G. \"Al Coatings of Steel Plates Produced by the Method of Hot Dipping\", 7th International Metallurgy and Materials Congress Proceedings Book, ( Ankara : UCTEA Chamber of Metallurgical Engineers), (1993).",
+    "year": 1993,
+    "link": null
+   }
+  ],
+  "Patents": [
+   {
+    "text": "Messing, G. L. and Suvaci, E. (2000): \"A Method for Fabricating Textured Ceramics , U.S. Patent 625,1335. Abstract",
+    "year": 2000,
+    "link": null
+   }
+  ]
+ }
+}

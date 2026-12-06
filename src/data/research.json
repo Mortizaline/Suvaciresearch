@@ -1,0 +1,58 @@
+{
+ "intro": "We design powders. The group studies how particle size, shape and surface chemistry can be controlled during synthesis and processing, and how these powder characteristics carry through to the microstructure and properties of advanced ceramics and functional materials.",
+ "areas": [
+  {
+   "tag": "Powder Synthesis",
+   "title": "Shape- and size-controlled particles",
+   "text": "Design of particle morphology through molten salt, hydrothermal and solvothermal synthesis, including plate-shaped ZnO, TiO₂, SnO₂ nanopowders and NaNbO₃ / SrTiO₃ electroceramic powders.",
+   "glyph": "shapes"
+  },
+  {
+   "tag": "Electroceramics",
+   "title": "Lead-free piezoelectric ceramics",
+   "text": "Alkali niobate (KNN-based) piezoceramics, single-crystal piezoceramics for biomedical applications and lead-free piezoelectric materials for nanogenerators in wearable electronics.",
+   "glyph": "cube"
+  },
+  {
+   "tag": "Microstructure",
+   "title": "Textured and engineered ceramics",
+   "text": "Texture development by templated grain growth and microstructure control in ZnO-based ceramics and varistors, and the link between grain orientation and anisotropic properties.",
+   "glyph": "texture"
+  },
+  {
+   "tag": "Colloids & Surfaces",
+   "title": "Metal oxide particles for cosmetics and health",
+   "text": "Surface and colloid chemistry of metal oxide particles for next-generation cosmetic formulations, UV-protective ZnO powders and pharmaceutical-grade zinc oxide.",
+   "glyph": "colloid"
+  },
+  {
+   "tag": "Traditional Ceramics",
+   "title": "Glazes, tiles and pigments",
+   "text": "Diopside-based wall tile glazes and engobes, stain resistance of polished porcelain tiles, multilayer pigment synthesis and high-purity alumina production.",
+   "glyph": "hex"
+  },
+  {
+   "tag": "Nanomaterials",
+   "title": "Nanostructured and carbon-based materials",
+   "text": "Production of graphene-based materials, Fe-doped Al₂O₃ substrates for carbon nanotube synthesis and nanotechnology-oriented materials design.",
+   "glyph": "sheet"
+  }
+ ],
+ "projects": [
+  {
+   "tag": "TÜBİTAK 1004 · NANOSIS",
+   "title": "Environment and Human Friendly Biocompatible Active and Integrated Systems that can be Used for Follow-up and Treatment",
+   "text": "Project coordinated by Prof. Dr. Ender Suvacı within the NANOSIS platform led by Sabancı University SUNUM. The group's work includes the synthesis of lead-free piezoelectric materials for nanogenerators in wearable electronics."
+  },
+  {
+   "tag": "2244 · Academia–Industry",
+   "title": "New generation cosmetic formulations containing metal oxide particles",
+   "text": "Development of formulations via the principles of surface and colloid chemistry."
+  },
+  {
+   "tag": "TÜBİTAK 2209-B",
+   "title": "Undergraduate industrial research projects",
+   "text": "Upgrading low-cost zinc oxide to pharmaceutical and cosmetic purity; environmentally friendly powder sunscreens with plate-structured ZnO."
+  }
+ ]
+}
