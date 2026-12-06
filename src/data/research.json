@@ -114,6 +114,19 @@
      "Capacitance, dielectric constant and loss"
     ]
    ]
+  },
+  {
+   "group": "At the university",
+   "items": [
+    [
+     "Scanning electron microscopy (SEM)",
+     "Particle shape, size and microstructure"
+    ],
+    [
+     "BET surface area",
+     "Specific surface area of powders"
+    ]
+   ]
   }
  ]
 }
