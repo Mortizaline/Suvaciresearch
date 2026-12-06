@@ -85,19 +85,19 @@
    "name": "Eskişehir Technical University",
    "role": "Host institution",
    "href": "https://www.eskisehir.edu.tr",
-   "logo": null
+   "logo": "/images/partners/estu.png"
   },
   {
    "name": "TÜBİTAK",
    "role": "Research funding",
    "href": "https://www.tubitak.gov.tr",
-   "logo": null
+   "logo": "/images/partners/tubitak.png"
   },
   {
    "name": "ENTEKNO Materials",
    "role": "Industry partner",
    "href": "https://www.enteknomaterials.com",
-   "logo": null
+   "logo": "/images/partners/entekno.png"
   }
  ]
 }
