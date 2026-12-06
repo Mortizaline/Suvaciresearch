@@ -1,5 +1,30 @@
 [
  {
+  "title": "Celebrating Prof. Suvacı's birthday in the lab",
+  "date": "2026",
+  "year": 2026,
+  "slug": "celebrating-prof-suvacis-birthday",
+  "paragraphs": [
+   "The group took a short break from lab work to celebrate Prof. Dr. Ender Suvacı's birthday in his office.",
+   "Group members gathered with a cake and their best wishes for the year ahead."
+  ],
+  "images": [
+   {
+    "src": "/images/birthday-2026-group.webp",
+    "w": 1400,
+    "h": 788,
+    "alt": "Group members with Prof. Suvacı in his office"
+   },
+   {
+    "src": "/images/birthday-2026-cake.webp",
+    "w": 787,
+    "h": 1400,
+    "alt": "A birthday cake presented to Prof. Suvacı",
+    "pos": "50% 72%"
+   }
+  ]
+ },
+ {
   "title": "Suvacı Research Group Participated in the 3rd NANOSIS Workshop",
   "date": "7 May 2024",
   "paragraphs": [
