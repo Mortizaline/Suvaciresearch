@@ -54,5 +54,66 @@
    "title": "Undergraduate industrial research projects",
    "text": "Upgrading low-cost zinc oxide to pharmaceutical and cosmetic purity; environmentally friendly powder sunscreens with plate-structured ZnO."
   }
+ ],
+ "facilities": [
+  {
+   "group": "Synthesis and processing",
+   "items": [
+    [
+     "Hydrothermal synthesis",
+     "Shape- and size-controlled particles from aqueous solution"
+    ],
+    [
+     "Furnaces",
+     "Calcination, molten salt synthesis and sintering"
+    ]
+   ]
+  },
+  {
+   "group": "Characterization",
+   "items": [
+    [
+     "X-ray diffraction (XRD)",
+     "Phase identification and crystal structure"
+    ],
+    [
+     "Thermal analysis (TG–DTA)",
+     "Mass change and thermal events on heating"
+    ],
+    [
+     "Malvern Zetasizer",
+     "Zeta potential and particle size in suspension"
+    ],
+    [
+     "UV–Vis spectroscopy",
+     "Optical absorption and band gap"
+    ],
+    [
+     "FTIR spectroscopy",
+     "Surface chemistry and functional groups"
+    ],
+    [
+     "Optical microscopy",
+     "Microstructure and particle morphology"
+    ]
+   ]
+  },
+  {
+   "group": "Electroceramic testing",
+   "items": [
+    [
+     "Poling setup",
+     "Polarization of piezoelectric ceramics"
+    ],
+    [
+     "d₃₃ meter",
+     "Piezoelectric charge coefficient"
+    ],
+    [
+     "LCR meter",
+     "Capacitance, dielectric constant and loss"
+    ]
+   ]
+  }
  ]
 }

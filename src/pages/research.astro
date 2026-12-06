@@ -23,14 +23,37 @@ import research from '../data/research.json';
     </div>
   </section>
 
+  <section class="band wash">
+    <div class="wrap">
+      <div class="sec-head"><h2>Facilities</h2><p>Equipment used in the group for making powders and measuring them.</p></div>
+      <div class="fac">
+        {research.facilities.map((g) => (
+          <div>
+            <h3>{g.group}</h3>
+            <ul class="ruled">
+              {g.items.map(([name, what]) => <li><strong>{name}</strong><span>{what}</span></li>)}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <Partners />
 </Layout>
 
 <style>
   .areas li { display: grid; grid-template-columns: 56px 12rem minmax(0, 1fr); gap: 1rem 2.5rem; align-items: start; padding: 2rem 0; }
+  .fac { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 3rem; }
+  .fac h3 { font-size: 1.25rem; margin: 0 0 .9rem; }
+  .fac ul { margin: 0; padding: 0; list-style: none; }
+  .fac li { padding: .9rem 0; border-bottom: 1px solid var(--hair); display: grid; gap: .15rem; }
+  .fac li span { color: var(--muted); font-size: .92rem; }
+  .fac li strong { font-weight: 500; }
   .tag { color: var(--muted); font-size: .95rem; margin: .2rem 0 0; }
   h3 { margin-bottom: .5rem; }
   li p:last-child { color: var(--graphite); max-width: 64ch; margin: 0; }
+  @media (max-width: 900px) { .fac { grid-template-columns: 1fr; } }
   @media (max-width: 760px) {
     .areas li { grid-template-columns: 56px minmax(0, 1fr); }
     .areas li > div { grid-column: 1 / -1; }
