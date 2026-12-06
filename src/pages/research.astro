@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import Glyph from '../components/Glyph.astro';
+import research from '../data/research.json';
+---
+<Layout title="Research" description={research.intro}>
+  <PageHero title="Powder technology and powder design" lede={research.intro} kicker="Research" />
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head"><h2>Research areas</h2><p>Each area starts from the particle: its size, its shape and its surface.</p></div>
+      <ul class="ruled areas">
+        {research.areas.map((a) => (
+          <li>
+            <Glyph kind={a.glyph} />
+            <p class="tag">{a.tag}</p>
+            <div><h3>{a.title}</h3><p>{a.text}</p></div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="band wash">
+    <div class="wrap">
+      <div class="sec-head"><h2>Selected projects</h2><p>Funded research and industry collaborations led by the group.</p></div>
+      <ul class="ruled projects">
+        {research.projects.map((p) => (
+          <li><p class="tag">{p.tag}</p><div><h3>{p.title}</h3><p>{p.text}</p></div></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .areas li { display: grid; grid-template-columns: 56px 12rem minmax(0, 1fr); gap: 1rem 2.5rem; align-items: start; padding: 2rem 0; }
+  .projects li { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 1rem 2.5rem; padding: 2rem 0; }
+  .tag { color: var(--muted); font-size: .95rem; margin: .2rem 0 0; }
+  h3 { margin-bottom: .5rem; }
+  li p:last-child { color: var(--graphite); max-width: 64ch; margin: 0; }
+  @media (max-width: 760px) {
+    .areas li { grid-template-columns: 56px minmax(0, 1fr); }
+    .areas li > div { grid-column: 1 / -1; }
+    .projects li { grid-template-columns: 1fr; }
+  }
+</style>

@@ -1,0 +1,17 @@
+---
+interface Props { title: string; lede?: string; kicker?: string }
+const { title, lede, kicker } = Astro.props;
+---
+<section class="page-hero">
+  <div class="wrap">
+    {kicker && <span class="kicker">{kicker}</span>}
+    <h1>{title}</h1>
+    {lede && <p class="lede">{lede}</p>}
+    <slot />
+  </div>
+</section>
+<style>
+  .page-hero { padding: clamp(3.5rem, 9vw, 6.5rem) 0 clamp(2.5rem, 6vw, 4rem); border-bottom: 1px solid var(--ink); }
+  h1 { max-width: 16ch; margin-bottom: 1.4rem; }
+  .lede { max-width: 46ch; }
+</style>

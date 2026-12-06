@@ -1,0 +1,47 @@
+---
+import site from '../data/site.json';
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const active = (href: string) => path === href || path.startsWith(href + '/') || (href === '/people' && path.startsWith('/alumni'));
+---
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/">
+      <img src="/images/logo-96.png" alt="" width="40" height="40" />
+      <span>Suvacı Research Group</span>
+    </a>
+    <button class="toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Main">
+      <ul>
+        {site.nav.map((n) => <li><a href={n.href} aria-current={active(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const btn = document.querySelector<HTMLButtonElement>('.site-header .toggle')!;
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+    btn.textContent = open ? 'Menu' : 'Close';
+  });
+</script>
+
+<style>
+  .site-header { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--hair); }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 68px; }
+  .brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--ink); font-family: var(--serif); font-size: 1.2rem; white-space: nowrap; }
+  ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.6rem; }
+  ul a { color: var(--graphite); text-decoration: none; font-size: .95rem; padding: .4rem 0; border-bottom: 1px solid transparent; }
+  ul a:hover { color: var(--ink); border-bottom-color: var(--hair); }
+  ul a[aria-current] { color: var(--cobalt); border-bottom-color: var(--cobalt); }
+  .toggle { display: none; font: 500 .95rem var(--sans); background: none; border: 1px solid var(--hair); padding: .5rem .9rem; cursor: pointer; color: var(--ink); }
+  @media (max-width: 980px) {
+    .toggle { display: block; }
+    nav { display: none; position: absolute; left: 0; right: 0; top: 68px; background: #fff; border-bottom: 1px solid var(--ink); }
+    .toggle[aria-expanded='true'] { border-color: var(--ink); }
+    .toggle[aria-expanded='true'] + nav { display: block; }
+    ul { flex-direction: column; gap: 0; padding: .5rem var(--gutter) 1.2rem; }
+    ul a { display: block; padding: .85rem 0; font-size: 1.1rem; border-bottom: 1px solid var(--hair); }
+  }
+</style>

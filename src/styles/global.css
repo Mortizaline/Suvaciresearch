@@ -1,0 +1,74 @@
+@import '@fontsource/spectral/300.css';
+@import '@fontsource/spectral/400.css';
+@import '@fontsource/spectral/500.css';
+@import '@fontsource/spectral/400-italic.css';
+@import '@fontsource-variable/ibm-plex-sans';
+
+:root {
+  --paper: #ffffff;
+  --wash: #f3f4f6;      /* cool neutral, like a sample stage */
+  --hair: #e3e6ea;
+  --ink: #16191d;
+  --graphite: #3b4148;
+  --muted: #69717b;
+  --sem: #24272b;       /* micrograph background */
+  --cobalt: #2f45c5;    /* CoAl2O4 cobalt blue */
+  --cobalt-deep: #1f2f94;
+  --serif: 'Spectral', 'Iowan Old Style', Georgia, serif;
+  --sans: 'IBM Plex Sans Variable', 'IBM Plex Sans', system-ui, sans-serif;
+  --max: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 90px; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--sans); font-size: 1.0625rem; line-height: 1.6;
+  -webkit-font-smoothing: antialiased; overflow-wrap: break-word;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--cobalt); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { color: var(--cobalt-deep); }
+:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 3px; }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--ink); margin: 0; letter-spacing: -.005em; }
+h1 { font-size: clamp(2.6rem, 6.2vw, 4.75rem); line-height: 1.04; font-weight: 300; }
+h2 { font-size: clamp(1.75rem, 3.2vw, 2.4rem); line-height: 1.15; }
+h3 { font-size: 1.3rem; line-height: 1.3; font-weight: 500; }
+p { margin: 0 0 1em; }
+
+.wrap { width: min(100% - 2 * var(--gutter), var(--max)); margin-inline: auto; }
+.band { padding-block: clamp(3.5rem, 9vw, 7rem); }
+.band + .band { border-top: 1px solid var(--hair); }
+.band.wash { background: var(--wash); border-top: 0; }
+.band.wash + .band { border-top: 0; }
+
+/* Section header: title left, short note right — reads like a paper's section heading */
+.sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem 3rem; align-items: end; margin-bottom: clamp(2rem, 5vw, 3.5rem); }
+.sec-head p { color: var(--muted); max-width: 52ch; margin: 0; }
+@media (max-width: 760px) { .sec-head { grid-template-columns: 1fr; } }
+
+.kicker { font-size: .95rem; color: var(--muted); margin-bottom: .9rem; display: block; }
+.lede { font-family: var(--serif); font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.5; color: var(--graphite); max-width: 40ch; }
+.muted { color: var(--muted); }
+.small { font-size: .92rem; }
+.measure { max-width: 68ch; }
+
+.button {
+  display: inline-block; padding: .8rem 1.4rem; font: 500 .97rem var(--sans); text-decoration: none;
+  border: 1px solid var(--ink); color: var(--ink); background: transparent; border-radius: 2px;
+  transition: background .15s, color .15s;
+}
+.button:hover { background: var(--ink); color: #fff; }
+.button.solid { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
+.button.solid:hover { background: var(--cobalt-deep); border-color: var(--cobalt-deep); }
+.textlink { font-weight: 500; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 1px; }
+
+/* Hairline list: entries separated by rules, two columns on wide screens */
+.ruled { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.ruled > li { padding: 1.4rem 0; border-bottom: 1px solid var(--hair); }
+
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }

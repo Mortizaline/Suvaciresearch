@@ -1,0 +1,125 @@
+{
+ "image": {
+  "src": "/images/award.webp",
+  "w": 400,
+  "h": 400
+ },
+ "groups": [
+  {
+   "category": "Scientific Awards",
+   "description": "National and international science and technology awards",
+   "items": [
+    {
+     "year": "2009",
+     "title": "Elginkan Foundation Technology Award"
+    },
+    {
+     "year": "2007",
+     "title": "Turkish Academy of Sciences Outstanding Young Scientist Award (TÜBA-GEBİP)"
+    },
+    {
+     "year": "2007",
+     "title": "First Prize, Hacettepe Teknokent Project Competition, Science and Engineering Category"
+    },
+    {
+     "year": "2007",
+     "title": "Çorum Journalists Association “Best of the Year” Science and Technology Award"
+    },
+    {
+     "year": "2006",
+     "title": "TÜBİTAK Incentive Award"
+    },
+    {
+     "year": "2002",
+     "title": "Middle East Technical University Prof. Dr. Mustafa N. Parlar Education and Research Foundation Technology Incentive Award"
+    },
+    {
+     "year": "2002",
+     "title": "Anadolu University Science and Technology Incentive Award"
+    },
+    {
+     "year": "2000",
+     "title": "Xerox Research Award for the Best Ph.D. Thesis in Materials Science, The Pennsylvania State University"
+    },
+    {
+     "year": "1999",
+     "title": "Third Prize, Ceramography Competition, Annual Meeting of the American Ceramic Society"
+    }
+   ]
+  },
+  {
+   "category": "Entrepreneurship and Leadership",
+   "description": "Scientific leadership and advanced technology entrepreneurship",
+   "items": [
+    {
+     "year": "2011",
+     "title": "Eskişehir Young Entrepreneurs Board, “Advanced Technology” Young Entrepreneurship Award"
+    },
+    {
+     "year": "2010",
+     "title": "First Prize in “Scientific Leadership”, JCI Turkey TOYP (Ten Outstanding Young Persons of Turkey) Competition"
+    }
+   ]
+  },
+  {
+   "category": "Best Poster Awards",
+   "description": "Conference awards received together with students",
+   "items": [
+    {
+     "year": "2014",
+     "title": "Best Poster Award, Polyurethanes Technical Conference, Dallas, Texas, USA (with M.Sc. student Kübra Ortaç and Ph.D. student Oktay Uysal)"
+    },
+    {
+     "year": "2012",
+     "title": "Best Poster Award, 10th Alumina Quality Workshop (with M.Sc. student Yasemen Güldoğan)"
+    },
+    {
+     "year": "2008",
+     "title": "Best Poster Award, XI International Ceramic Powder Processing Symposium, Nagoya, Japan (with Res. Asst. Yasemin Çelik)"
+    },
+    {
+     "year": "2008",
+     "title": "Best Poster Award, NanoTR4 Nanoscience and Nanotechnology Conference, Istanbul, Turkey (with Res. Asst. Yasemin Çelik)"
+    },
+    {
+     "year": "1998",
+     "title": "Best Poster Award, Turkish Ceramic Congress"
+    },
+    {
+     "year": "1996 · 1998",
+     "title": "Best Poster Award (twice), Industrial Advisory Board Meetings of the Particulate Materials Research Center"
+    }
+   ]
+  },
+  {
+   "category": "Fellowships and Student Awards",
+   "description": "Research fellowships, summer schools and graduate-period awards",
+   "items": [
+    {
+     "year": "2004",
+     "title": "Alexander von Humboldt Research Fellowship"
+    },
+    {
+     "year": "2003",
+     "title": "NATO-ASI Nanotechnology Summer School Fellowship"
+    },
+    {
+     "year": "1999",
+     "title": "Norman and Ardeth Frisbey International Student Award, The Pennsylvania State University"
+    },
+    {
+     "year": "1998",
+     "title": "Graduate Student Scholarship, Southern California Section of the American Ceramic Society"
+    },
+    {
+     "year": "1996",
+     "title": "U.S. National Science Foundation (NSF) Summer School Fellowship on Nanotechnology in Materials Science"
+    },
+    {
+     "year": "1994",
+     "title": "Republic of Turkey Ministry of National Education Scholarship for Graduate Study Abroad"
+    }
+   ]
+  }
+ ]
+}

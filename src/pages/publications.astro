@@ -1,0 +1,104 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import pubs from '../data/publications.json';
+const types = [
+  { id: 'Articles', label: 'Journal articles', one: 'Journal article' },
+  { id: 'Proceedings', label: 'Conference contributions', one: 'Conference contribution' },
+  { id: 'Patents', label: 'Patents', one: 'Patent' },
+];
+const lists = pubs.lists as Record<string, { text: string; year: number | null; link: string | null }[]>;
+const all = types.flatMap((t) => lists[t.id].map((p) => ({ ...p, type: t.id })));
+const years = [...new Set(all.map((p) => p.year).filter(Boolean))].sort((a, b) => b! - a!);
+const byYear = years.map((y) => ({ year: y, items: all.filter((p) => p.year === y) }));
+---
+<Layout title="Publications" description="Journal articles, conference contributions and patents of the Suvacı Research Group.">
+  <PageHero title="Publications" lede="The complete, current list of the group's work is kept in the databases below. The archive on this page covers journal articles, conference contributions and patents up to 2016." />
+
+  <section class="band dbs-band">
+    <div class="wrap dbs">
+      {pubs.databases.map((d) => (
+        <a href={d.href} target="_blank" rel="noopener"><span class="name">{d.name}</span><span class="desc">{d.desc}</span></a>
+      ))}
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="tools">
+        <div class="filters" role="group" aria-label="Show">
+          <button type="button" data-type="all" aria-pressed="true">All <span>{all.length}</span></button>
+          {types.map((t) => <button type="button" data-type={t.id} aria-pressed="false">{t.label} <span>{lists[t.id].length}</span></button>)}
+        </div>
+        <label class="search"><span class="visually-hidden">Search publications</span><input type="search" placeholder="Search by author, title or journal" /></label>
+      </div>
+      <p class="empty" hidden>Nothing matches this search. Try an author's surname or a material, such as ZnO.</p>
+      {byYear.map((g) => (
+        <section class="year">
+          <h2>{g.year}</h2>
+          <ol>
+            {g.items.map((p) => (
+              <li data-type={p.type}>
+                <p>{p.text}</p>
+                <p class="meta">{types.find((t) => t.id === p.type)!.one}{p.link && <> · <a href={p.link} target="_blank" rel="noopener">Read the article</a></>}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+    </div>
+  </section>
+</Layout>
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>('.filters button');
+  const input = document.querySelector<HTMLInputElement>('.search input')!;
+  let type = 'all';
+  function apply() {
+    const q = input.value.trim().toLocaleLowerCase('tr');
+    let shown = 0;
+    document.querySelectorAll<HTMLElement>('.year').forEach((y) => {
+      let n = 0;
+      y.querySelectorAll<HTMLElement>('li').forEach((li) => {
+        const ok = (type === 'all' || li.dataset.type === type) && (!q || li.textContent!.toLocaleLowerCase('tr').includes(q));
+        li.hidden = !ok; if (ok) n++;
+      });
+      y.hidden = n === 0; shown += n;
+    });
+    document.querySelector<HTMLElement>('.empty')!.hidden = shown > 0;
+  }
+  buttons.forEach((b) => b.addEventListener('click', () => {
+    type = b.dataset.type!;
+    buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    apply();
+  }));
+  input.addEventListener('input', apply);
+</script>
+
+<style>
+  .dbs-band { padding-block: 0; border-bottom: 1px solid var(--hair); }
+  .dbs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dbs a { display: block; padding: 1.8rem 1.5rem 1.8rem 0; text-decoration: none; border-right: 1px solid var(--hair); }
+  .dbs a + a { padding-left: 1.5rem; }
+  .dbs a:last-child { border-right: 0; }
+  .name { display: block; font-family: var(--serif); font-size: 1.45rem; color: var(--ink); }
+  .dbs a:hover .name { color: var(--cobalt); }
+  .desc { color: var(--muted); font-size: .95rem; }
+  @media (max-width: 760px) { .dbs { grid-template-columns: 1fr; } .dbs a, .dbs a + a { padding: 1.2rem 0; border-right: 0; border-bottom: 1px solid var(--hair); } }
+
+  .tools { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: center; padding-bottom: 1.5rem; margin-bottom: 1rem; border-bottom: 1px solid var(--ink); }
+  .filters { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .filters button { font: 500 .93rem var(--sans); padding: .5rem .9rem; border: 1px solid var(--hair); background: #fff; color: var(--graphite); cursor: pointer; }
+  .filters button span { color: var(--muted); }
+  .filters button[aria-pressed='true'] { border-color: var(--ink); color: var(--ink); box-shadow: inset 0 -2px 0 var(--cobalt); }
+  .search input { font: inherit; width: min(100%, 24rem); min-width: 16rem; padding: .55rem .8rem; border: 1px solid var(--hair); }
+  .search input:focus { border-color: var(--ink); outline: none; }
+  .empty { color: var(--muted); }
+  .year { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 1rem 2rem; padding: 1.8rem 0; border-bottom: 1px solid var(--hair); }
+  .year h2 { font-size: 1.9rem; color: var(--cobalt); position: sticky; top: 90px; align-self: start; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  ol li + li { margin-top: 1.3rem; }
+  li p { margin: 0; max-width: 78ch; }
+  .meta { color: var(--muted); font-size: .9rem; margin-top: .25rem; }
+  @media (max-width: 640px) { .year { grid-template-columns: 1fr; } .year h2 { position: static; } }
+</style>

@@ -1,0 +1,20 @@
+{
+  "name": "suvaciresearch",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "news": "node scripts/fetch-news.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/ibm-plex-sans": "^5.3.1",
+    "@fontsource/spectral": "^5.3.1",
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "fast-xml-parser": "^5.12.1"
+  }
+}

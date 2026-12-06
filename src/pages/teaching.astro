@@ -1,0 +1,35 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import courses from '../data/courses.json';
+const terms = ['Fall', 'Spring'].map((t) => ({ t, items: courses.filter((c) => c.term === t) }));
+---
+<Layout title="Teaching" description="Courses taught by Prof. Dr. Ender Suvacı at Eskişehir Technical University, with lecture notes.">
+  <PageHero title="Teaching" lede="Undergraduate and graduate courses given by Prof. Dr. Ender Suvacı at the Department of Materials Science and Engineering. Lecture notes for each course are linked below." />
+  <section class="band">
+    <div class="wrap terms">
+      {terms.map(({ t, items }) => (
+        <div>
+          <h2>{t} semester</h2>
+          <ul class="ruled">
+            {items.map((c) => (
+              <li>
+                <span class="code">{c.code}</span>
+                <h3>{c.name}</h3>
+                <a class="textlink" href={c.notes} target="_blank" rel="noopener">Open lecture notes</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+</Layout>
+<style>
+  .terms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 4rem; }
+  .terms h2 { margin-bottom: 1.2rem; }
+  .ruled li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: .3rem 1.5rem; padding: 1.5rem 0; }
+  .code { color: var(--cobalt); font-weight: 500; padding-top: .2rem; }
+  .ruled a { grid-column: 2; justify-self: start; }
+  @media (max-width: 800px) { .terms { grid-template-columns: 1fr; } }
+</style>
