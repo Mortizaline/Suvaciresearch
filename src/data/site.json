@@ -54,34 +54,55 @@
  },
  "newsSources": [
   {
+   "id": "ecers-events",
+   "type": "ecers-events",
+   "label": "Conferences & events",
+   "name": "European Ceramic Society",
+   "url": "https://ecers.org/en/ec/conferences-calendar",
+   "home": "https://ecers.org/en/ec/conferences-calendar"
+  },
+  {
+   "id": "ecers-news",
+   "type": "ecers-news",
+   "label": "Ceramics community news",
+   "name": "European Ceramic Society",
+   "url": "https://ecers.org/en/ec/news-2026",
+   "home": "https://ecers.org"
+  },
+  {
    "id": "pm",
    "label": "Powder Technology",
    "name": "Powder Metallurgy Review",
-   "url": "https://www.pm-review.com/feed/"
+   "url": "https://www.pm-review.com/feed/",
+   "home": "https://www.pm-review.com"
   },
   {
    "id": "nano",
    "label": "Nanotechnology",
    "name": "Nanowerk",
-   "url": "https://www.nanowerk.com/nwfeedcomplete.xml"
+   "url": "https://www.nanowerk.com/nwfeedcomplete.xml",
+   "home": "https://www.nanowerk.com"
   },
   {
    "id": "mat",
    "label": "Advanced Materials & Ceramics",
    "name": "AZoM",
-   "url": "https://www.azom.com/rss/news.aspx"
+   "url": "https://www.azom.com/rss/news.aspx",
+   "home": "https://www.azom.com"
   },
   {
    "id": "bat",
    "label": "Batteries & Energy Materials",
    "name": "Batteries News",
-   "url": "https://www.batteriesnews.com/feed/"
+   "url": "https://www.batteriesnews.com/feed/",
+   "home": "https://www.batteriesnews.com"
   },
   {
    "id": "phys",
    "label": "Nanoscience Research",
    "name": "Phys.org",
-   "url": "https://phys.org/rss-feed/nanotech-news/"
+   "url": "https://phys.org/rss-feed/nanotech-news/",
+   "home": "https://phys.org"
   }
  ],
  "partners": [
