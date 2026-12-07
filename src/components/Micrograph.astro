@@ -63,7 +63,7 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     seed = 7; parts = []; fines = [];
     const cell = W / 7.2;
-    const kinds: Kind[] = ['hex', 'hex', 'sphere', 'cube', 'edge', 'hex', 'sphere'];
+    const kinds: Kind[] = ['hex', 'hex', 'sphere', 'cube', 'hex', 'sphere', 'cube'];
     let i = 0;
     for (let y = cell * 0.55; y < H + cell * 0.3; y += cell * 0.86) {
       const row = Math.round(y / cell);
