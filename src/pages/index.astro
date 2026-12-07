@@ -8,18 +8,9 @@ import research from '../data/research.json';
 import people from '../data/people.json';
 import news from '../data/news.json';
 import site from '../data/site.json';
-import pubs from '../data/publications.json';
-import awards from '../data/awards.json';
 
 const latest = [...news].sort((a, b) => b.year - a.year).slice(0, 3);
 const head = people.head;
-const L = pubs.lists as Record<string, unknown[]>;
-const facts = [
-  { n: L.Articles.length, label: 'journal articles' },
-  { n: L.Patents.length, label: 'patents' },
-  { n: L.Proceedings.length, label: 'conference contributions' },
-  { n: awards.groups.reduce((t, g) => t + g.items.length, 0), label: 'awards and fellowships' },
-];
 ---
 <Layout>
   <section class="hero">
@@ -34,11 +25,6 @@ const facts = [
         </div>
       </div>
       <Micrograph />
-    </div>
-    <div class="wrap">
-      <ul class="facts">
-        {facts.map((f) => <li><strong>{f.n}</strong><span>{f.label}</span></li>)}
-      </ul>
     </div>
   </section>
 
@@ -113,7 +99,7 @@ const facts = [
 </Layout>
 
 <style>
-  .hero { padding: clamp(2.5rem, 6vw, 5rem) 0 0; background: #16191d; color: #f3f4f6; }
+  .hero { padding: clamp(2.5rem, 6vw, 5rem) 0 clamp(3rem, 7vw, 5.5rem); background: #16191d; color: #f3f4f6; }
   .hero .kicker { color: #9aa3ad; }
   .hero :focus-visible { outline-color: #fff; }
   .hero h1 { color: #fff; }
@@ -121,17 +107,8 @@ const facts = [
   .hero .button:not(.solid) { background: transparent; color: #fff; border-color: rgba(255,255,255,.45); }
   .hero .button:not(.solid):hover { background: #fff; color: #16191d; border-color: #fff; }
   .hero :global(.micrograph .frame) { box-shadow: 0 0 0 1px rgba(255,255,255,.08); }
-  .facts { list-style: none; margin: clamp(2.5rem, 5vw, 4rem) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid rgba(255,255,255,.18); }
-  .facts li { padding: 1.4rem 1.5rem 1.6rem 0; display: grid; gap: .2rem; align-content: start; }
-  .facts li + li { padding-left: 1.5rem; border-left: 1px solid rgba(255,255,255,.12); }
-  .facts strong { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 3.6vw, 2.8rem); line-height: 1; color: #fff; font-variant-numeric: lining-nums; }
-  .facts span { color: #9aa3ad; font-size: .9rem; }
   @media (max-width: 760px) {
-    .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .facts li, .facts li + li { padding: 1.2rem 1rem 1.3rem 0; border-left: 0; }
-    .facts li:nth-child(even) { padding-left: 1rem; border-left: 1px solid rgba(255,255,255,.12); }
-    .facts li:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.12); }
-  }
+          }
   .hero-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
   .hero h1 { margin-bottom: 1.4rem; }
   .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2.2rem; }
