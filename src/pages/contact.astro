@@ -57,17 +57,17 @@ const [lat, lon] = c.coords;
   .map { margin: 0; border-top: 1px solid var(--ink); }
   .canvas { position: relative; aspect-ratio: 800 / 360; margin: 1.5rem 0 1rem; }
   svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-  .land { fill: var(--wash); stroke: #fff; stroke-width: .8; }
-  .tr { fill: #e6e9ee; stroke: var(--graphite); stroke-width: 1; stroke-linejoin: round; }
+  .land { fill: var(--land); stroke: var(--paper); stroke-width: .8; }
+  .tr { fill: var(--tr); stroke: var(--graphite); stroke-width: 1; stroke-linejoin: round; }
   .lead { stroke: var(--cobalt); stroke-width: 1; }
 
-  .city, .tag { text-shadow: 0 0 3px #e6e9ee, 0 0 3px #e6e9ee, 0 0 6px #e6e9ee; }
+  .city, .tag { text-shadow: 0 0 3px var(--tr), 0 0 3px var(--tr), 0 0 6px var(--tr); }
   .city { position: absolute; transform: translate(-4px, -50%); display: flex; align-items: center; gap: .4rem; font-size: .82rem; color: var(--muted); white-space: nowrap; }
   .city i { width: 6px; height: 6px; border-radius: 50%; background: var(--graphite); flex: none; }
 
   .here { position: absolute; width: 0; height: 0; }
   .here b, .here::before { position: absolute; left: 0; top: 0; border-radius: 50%; transform: translate(-50%, -50%); }
-  .here b { width: 12px; height: 12px; background: var(--cobalt); box-shadow: 0 0 0 3px #fff; }
+  .here b { width: 12px; height: 12px; background: var(--cobalt); box-shadow: 0 0 0 3px var(--paper); }
   .here::before { content: ''; width: 12px; height: 12px; border: 1.5px solid var(--cobalt); animation: ring 2.4s ease-out infinite; }
   @keyframes ring { from { width: 12px; height: 12px; opacity: .9; } to { width: 56px; height: 56px; opacity: 0; } }
 

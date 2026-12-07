@@ -26,6 +26,8 @@ import site from '../data/site.json';
   li:last-child { border-right: 0; }
   a { display: flex; align-items: center; min-height: 88px; text-decoration: none; color: var(--ink); }
   img { height: 52px; max-width: 100%; width: auto; object-fit: contain; }
+  :global(:root[data-theme='dark']) img { background: #fff; padding: .55rem .8rem; }
+  @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) img { background: #fff; padding: .55rem .8rem; } }
   .word { font-family: var(--serif); font-size: 1.5rem; line-height: 1.2; }
   a:hover .word { color: var(--cobalt); }
   .role { color: var(--muted); font-size: .92rem; }

@@ -23,9 +23,10 @@ const featured = featuredKeys
   .filter((f) => f.year)
   .sort((a, b) => Number(b.year) - Number(a.year));
 const total = all.length;
+const slug = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 ---
 <Layout title="Awards" description="National and international awards and fellowships of Prof. Dr. Ender Suvacı and the Suvacı Research Group.">
-  <PageHero title="Awards and fellowships" lede={`${total} national and international awards, fellowships and best poster awards received by Prof. Dr. Ender Suvacı and the group since 1994.`} />
+  <PageHero morph="octa" title="Awards and fellowships" lede={`${total} national and international awards, fellowships and best poster awards received by Prof. Dr. Ender Suvacı and the group since 1994.`} />
 
   <section class="band feat-band">
     <div class="wrap">
@@ -42,22 +43,34 @@ const total = all.length;
     </div>
   </section>
 
-  {awards.groups.map((g, i) => (
-    <section class:list={['band', { wash: i % 2 === 0 }]}>
-      <div class="wrap">
-        <div class="head">
-          <svg class="emblem" viewBox="0 0 64 64" aria-hidden="true" set:html={emblems[g.category] ?? ''} />
-          <div>
-            <h2>{g.category}</h2>
-            <p>{g.description} · {g.items.length}</p>
-          </div>
-        </div>
-        <ul class="ruled">
-          {g.items.map((a) => <li><span class="year">{a.year}</span><p>{a.title}</p></li>)}
-        </ul>
+  <section class="band wash">
+    <div class="wrap">
+      <div class="sec-head"><h2>By category</h2><p>Select a category to see its awards.</p></div>
+      <div class="rv-grid" data-reveal>
+        {awards.groups.map((g) => {
+          const id = slug(g.category);
+          const ys = g.items.flatMap((a) => String(a.year).match(/\d{4}/g) ?? []).map(Number);
+          return (
+            <>
+              <button class="rv-card" type="button" aria-expanded="false" aria-controls={`p-${id}`} data-id={id}>
+                <svg class="rv-icon" viewBox="0 0 64 64" aria-hidden="true" set:html={emblems[g.category] ?? ''} />
+                <span class="rv-name">{g.category}</span>
+                <span class="rv-meta"><span><b>{g.items.length}</b> · {Math.min(...ys)}–{Math.max(...ys)}</span><i>Show</i></span>
+              </button>
+              <section class="rv-panel" id={`p-${id}`} hidden>
+                <h3>{g.category}</h3>
+                <p class="muted">{g.description}</p>
+                <ul class="ruled">
+                  {g.items.map((a) => <li><span class="year">{a.year}</span><p>{a.title}</p></li>)}
+                </ul>
+                <button class="rv-close" type="button">Close</button>
+              </section>
+            </>
+          );
+        })}
       </div>
-    </section>
-  ))}
+    </div>
+  </section>
 </Layout>
 <style>
   .feat-band { padding-block: clamp(2rem, 4vw, 3rem); }
@@ -69,6 +82,7 @@ const total = all.length;
   .featured strong { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; line-height: 1.2; color: var(--ink); }
   .fl { color: var(--muted); font-size: .9rem; margin-top: .2rem; }
 
+  .muted { color: var(--muted); margin: 0 0 1rem; }
   .head { display: flex; align-items: center; gap: 1.4rem; margin-bottom: 1.6rem; }
   .head h2 { margin: 0; }
   .head p { margin: .3rem 0 0; color: var(--muted); }
@@ -79,3 +93,4 @@ const total = all.length;
   @media (max-width: 860px) { .featured { grid-template-columns: 1fr; } .featured li + li { padding-left: 0; border-left: 0; border-top: 1px solid var(--hair); } }
   @media (max-width: 560px) { .ruled li { grid-template-columns: 1fr; } .emblem { width: 48px; height: 48px; } }
 </style>
+<script>import '../scripts/reveal';</script>
