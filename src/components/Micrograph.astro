@@ -1,26 +1,30 @@
 ---
 // Homepage hero illustration in the visual language of an SEM micrograph:
 // irregular, widely sized powder particles turn into designed morphologies
-// (hexagonal platelets, spheres, cubes, platelets seen edge-on) with a narrow
+// (hexagonal platelets, spheres and cubes) with a narrow
 // size distribution — the core idea of powder design.
 // Drawn on a canvas; with reduced motion the designed state is shown at once.
 ---
-<figure class="micrograph">
-  <div class="frame">
-    <canvas role="img" aria-label="Illustration of powder particles turning into designed shapes: hexagonal platelets, spheres and cubes"></canvas>
-    <button class="replay" type="button">Replay</button>
-  </div>
-</figure>
+<div class="micrograph" aria-hidden="true">
+  <canvas></canvas>
+  <div class="veil"></div>
+  <button class="replay" type="button" tabindex="-1">Replay</button>
+</div>
 
 <style>
-  .micrograph { margin: 0; }
-  .frame { position: relative; aspect-ratio: 5 / 4; background: var(--sem); overflow: hidden; }
+  /* Fills its positioned parent (the homepage hero) edge to edge. */
+  .micrograph { position: absolute; inset: 0; overflow: hidden; background: #16191d; }
   canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  /* Darkens the side where the title sits so the text stays readable. */
+  .veil { position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(90deg, rgba(22,25,29,.94) 0%, rgba(22,25,29,.82) 34%, rgba(22,25,29,.25) 62%, rgba(22,25,29,0) 80%),
+                linear-gradient(0deg, rgba(22,25,29,.6), rgba(22,25,29,0) 30%); }
+  @media (max-width: 800px) { .veil { background: linear-gradient(0deg, rgba(22,25,29,.95) 0%, rgba(22,25,29,.86) 55%, rgba(22,25,29,.55) 100%); } }
   .replay {
-    position: absolute; right: .75rem; bottom: .75rem; font: 500 .8rem var(--sans); color: #e9ecef;
-    background: rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.25); padding: .35rem .7rem; cursor: pointer;
+    position: absolute; right: 1rem; bottom: 1rem; font: 500 .78rem var(--sans); color: #c9ced5;
+    background: rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.2); padding: .3rem .65rem; cursor: pointer;
   }
-  .replay:hover { background: rgba(0,0,0,.6); }
+  .replay:hover { background: rgba(0,0,0,.6); color: #fff; }
 </style>
 
 <script>
@@ -62,7 +66,7 @@
     canvas.width = W * dpr; canvas.height = H * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     seed = 7; parts = []; fines = [];
-    const cell = W / 7.2;
+    const cell = Math.max(78, Math.min(150, W / 11));
     const kinds: Kind[] = ['hex', 'hex', 'sphere', 'cube', 'hex', 'sphere', 'cube'];
     let i = 0;
     for (let y = cell * 0.55; y < H + cell * 0.3; y += cell * 0.86) {
@@ -78,7 +82,7 @@
         });
       }
     }
-    for (let j = 0; j < 260; j++) fines.push({ x: rnd() * W, y: rnd() * H, r: 0.6 + Math.pow(rnd(), 3) * 2.6, t: 80 + rnd() * 90 });
+    for (let j = 0; j < Math.round(W * H / 2600); j++) fines.push({ x: rnd() * W, y: rnd() * H, r: 0.6 + Math.pow(rnd(), 3) * 2.6, t: 80 + rnd() * 90 });
   }
 
   const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
@@ -123,7 +127,7 @@
   }
 
   function draw(t: number) {
-    ctx.fillStyle = '#24272b'; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = '#16191d'; ctx.fillRect(0, 0, W, H);
     for (const f of fines) {
       ctx.globalAlpha = 1 - ease(t) * 0.85; // fines are consumed as the powder is designed
       ctx.fillStyle = `rgb(${f.t},${f.t + 2},${f.t + 5})`;
